@@ -363,9 +363,9 @@
   "priceTable": {
     "comparisonTitle": "Comparer toutes les fonctionnalités",
     "categoryTitles": {
-      "limits": "Limites du plan",
+      "limits": "Crédits & limites",
       "builder": "Créateur de sondage",
-      "responses": "Réponses & IA",
+      "responses": "Réponses & résumés",
       "branding": "Identité & personnalisation",
       "engagement": "Engagement & récompenses",
       "support": "Support"
@@ -373,10 +373,30 @@
     "includesLabel": "Inclus :",
     "inheritsLabel": "Tout dans {tier}, plus :",
     "cardFeatures": [
-      ["250 répondants / projet", "Convos, sondages & quiz", "Système XP & logique de saut"],
-      ["1 000 répondants / projet", "Plus de personnalisation", "Notifications de nouvelles réponses", "Crédits IA pour brouillons & résumés"],
-      ["10 000 répondants / projet", "Création de scripts avancés & logique", "Allocation de crédits IA plus élevée"],
-      ["Ton propre nom, avatar & bio de bot"]
+      [
+        "100 000 crédits par mois, environ 2 000 réponses",
+        "Aucune limite de projets ni de répondants",
+        "Convos, votes & quiz",
+        "Système XP & logique de saut"
+      ],
+      [
+        "700 000 crédits par mois, environ 14 000 réponses",
+        "Plus de personnalisation",
+        "Notifications de nouvelles réponses",
+        "Pas de limite quotidienne pour les brouillons, l’Audit et les résumés"
+      ],
+      [
+        "1 250 000 crédits par mois, environ 25 000 réponses",
+        "Création de scripts avancés & logique"
+      ],
+      [
+        "Ton propre nom, avatar & bio de bot",
+        "1 250 000 crédits par mois"
+      ],
+      [
+        "6 000 000 crédits par mois, environ 120 000 réponses",
+        "De la marge pour tes mois les plus chargés"
+      ]
     ],
     "tiers": [
       {
@@ -402,6 +422,13 @@
         "description": "Ton propre bot, avatar et description avec les options VIP !",
         "price": "199 $/an",
         "image": "/images/custom-bot.png"
+      },
+      {
+        "name": "MAX",
+        "inherits": "VIP",
+        "description": "Toutes les options VIP et le plus de crédits, pour les communautés les plus actives.",
+        "price": "19,99 $/mois<br>199,99 $/an",
+        "image": "/images/subo-vip-100.png"
       }
     ],
     "tableData": [
@@ -410,46 +437,53 @@
         "✓<br>Système de tickets",
         "✓<br>Support premium",
         "✓<br>Support premium",
+        "✓<br>Support premium",
         "✓<br>Support premium"
       ],
       [
-        "Répondants",
-        "250 / projet",
-        "1000 / projet",
-        "10000 / projet",
-        "10000 / projet"
+        "Crédits mensuels<br><small>Chaque réponse utilise 50 crédits. Les crédits se renouvellent chaque mois et ne se cumulent pas.</small>",
+        "100 000",
+        "700 000",
+        "1 250 000",
+        "1 250 000",
+        "6 000 000"
       ],
       [
-        "Réponses<br><small>Réponse = Répondant x Question (ex : 60 répondants à 5 questions = 300 réponses)</small>",
-        "1 000 / projet",
-        "5 000 / projet",
-        "50 000 / projet",
-        "50 000 / projet"
+        "Réponses par mois<br><small>Environ, avec les crédits mensuels</small>",
+        "environ 2 000<br><small>jusqu’à 500 par jour</small>",
+        "environ 14 000",
+        "environ 25 000",
+        "environ 25 000",
+        "environ 120 000"
       ],
       [
-        "Projets totaux<br><small>Total des projets stockés. Supprime les anciens projets pour rester dans une offre plus petite.</small>",
-        "10 / serveur",
-        "200 / serveur",
-        "400 / serveur",
-        "400 / serveur"
+        "Projets, répondants & réponses par projet<br><small>Sans limite à partir du 15 décembre 2026</small>",
+        "Sans limite",
+        "Sans limite",
+        "Sans limite",
+        "Sans limite",
+        "Sans limite"
       ],
       [
-        "Projets actifs<br><small>Sondages et Convos ouverts ou programmés en même temps</small>",
-        "5 / serveur",
-        "20 / serveur",
-        "40 / serveur",
-        "40 / serveur"
+        "Plus de crédits quand il en faut<br><small>Les packs de crédits n’expirent jamais. La facturation à l’usage est réservée aux offres payantes achetées dans le tableau de bord Subo.</small>",
+        "✓<br>Packs de crédits",
+        "✓<br>Packs ou facturation à l’usage",
+        "✓<br>Packs ou facturation à l’usage",
+        "✓<br>Packs ou facturation à l’usage",
+        "✓<br>Packs ou facturation à l’usage"
       ],
       [
         "Blocs<br><small>Blocs de questions et de contenu</small>",
         "10 / projet",
         "30 / projet",
         "50 / projet",
+        "50 / projet",
         "50 / projet"
       ],
       [
         "Suppression de l’auto-promo",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -459,11 +493,13 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Notifications de nouvelles réponses<br><small>Nouvelles réponses publiées dans un canal privé avec ping optionnel</small>",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -473,11 +509,13 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Suppression de certaines réponses<br><small>Supprime tout ou partie des réponses d’un projet</small>",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -487,10 +525,12 @@
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Logique de saut & récompenses conditionnelles<br><small>Branche les questions et déclenche XP, rôles ou succès selon les réponses</small>",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -501,12 +541,14 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Éditeur d'expressions avancé<br><small>Logique conditionnelle complexe pour les règles de saut et les récompenses</small>",
         "✗",
         "✗",
+        "✓",
         "✓",
         "✓"
       ],
@@ -515,18 +557,21 @@
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
       ],
       [
-        "Crédits IA<br><small>Nécessaires pour générer des brouillons de sondage avec /brouillon et résumer les réponses ouvertes</small>",
-        "10k essai unique",
-        "✓<br>500k / mois",
-        "✓<br>1 million / mois",
-        "✓<br>1 million / mois"
+        "Brouillons, Audit & résumés<br><small>Payés en crédits</small>",
+        "✓<br>5 brouillons, 10 audits, 1 résumé par jour<br><small>Les brouillons Deep utilisent des crédits achetés</small>",
+        "✓<br>Sans limite quotidienne",
+        "✓<br>Sans limite quotidienne",
+        "✓<br>Sans limite quotidienne",
+        "✓<br>Sans limite quotidienne"
       ],
       [
         "Récompense de rôle",
         "✗<br><small>1 rôle pour tout répondant à n'importe quel projet</small>",
+        "✓<br>par projet",
         "✓<br>par projet",
         "✓<br>par projet",
         "✓<br>par projet"
@@ -536,10 +581,12 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Système XP<br><small>classement et jusqu’à 5 récompenses de rôle selon XP total</small>",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -550,6 +597,7 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
@@ -557,7 +605,8 @@
         "✗",
         "✗",
         "✗",
-        "✓"
+        "✓",
+        "✗"
       ]
     ],
     "buttonRow": [
@@ -579,6 +628,11 @@
       {
         "text": "Personnalise-le",
         "class": "button button--primary-border",
+        "href": "https://app.subo.gg/app/settings#plan"
+      },
+      {
+        "text": "À partir du 1er janvier",
+        "class": "button button--dark-max-border",
         "href": "https://app.subo.gg/app/settings#plan"
       }
     ]
@@ -724,6 +778,7 @@
   "heroTitle": "AVEC LES OFFRES PAYANTES",
   "heroSubtitle": "Commence gratuitement.<br/> Upgrade pour débloquer plus de fonctionnalités et soutenir le développement.",
   "heroDescription": "Que tu gères un petit groupe ou une grosse communauté active, Subo a le plan qu’il te faut.<br>",
+  "decemberNote": "<strong>Ces prix s’appliquent à partir du 1er janvier 2027.</strong> D’ici là, chaque offre garde ses crédits actuels : 500 000 par mois pour Premium, 1 000 000 pour VIP et Perso. Les limites de projets, de répondants et de réponses sont levées le 15 décembre. Max, les packs de crédits et la facturation à l’usage sont disponibles à partir du 1er janvier.",
   "stripeCardTitle": "STRIPE",
   "stripeCardFeatures": [
     "Tous les plans (y compris bot perso), mensuel ou annuel, 1 serveur ou plus",
@@ -798,8 +853,20 @@
   "faqSectionTitle": "Questions fréquentes",
   "faqs": [
     {
-      "question": "Que se passe-t-il si tu annules ton abonnement premium ?",
-      "answer": "À la fin de ton abonnement (mois, année), ton bot repasse en version gratuite Subo. Tu peux continuer à l’utiliser, mais avec les limites du plan gratuit. Si t’as un projet en cours, il peut s’arrêter si tu dépasses la limite de réponses. Si t’as trop de projets, faudra peut-être en supprimer avant d’en créer des nouveaux."
+      "question": "Les réponses utilisent-elles vraiment des crédits ?",
+      "answer": "Oui, à partir du 1er janvier 2027. Chaque réponse d’un membre utilise 50 crédits, comme chaque bloc d’action qui se déclenche. Les blocs de contenu sont gratuits, changer son vote le même jour et les réponses de test ne comptent pas, et une question à choix multiples compte une seule fois. En échange, il n’y a plus de limite de projets, de répondants ni de réponses par projet."
+    },
+    {
+      "question": "Les prix de Premium et VIP changent-ils ?",
+      "answer": "Non. Premium et VIP gardent leur prix et ont plus de crédits : Premium passe de 500 000 à 700 000 crédits par mois, VIP de 1 000 000 à 1 250 000. Max est nouveau, à 19,99 $ par mois ou 199,99 $ par an, avec 6 000 000 crédits par mois."
+    },
+    {
+      "question": "Que se passe-t-il quand on n’a plus de crédits ?",
+      "answer": "Les membres qui ont commencé à répondre terminent, et aucun projet n’est fermé. Les nouveaux membres ne peuvent pas commencer tant que des crédits ne sont pas ajoutés ou que tes crédits mensuels ne sont pas renouvelés. Tu peux acheter un pack de crédits dans le tableau de bord Subo ou dans la boutique Discord, ou activer la facturation à l’usage avec un plafond de dépenses si ton offre payante a été achetée dans le tableau de bord Subo."
+    },
+    {
+      "question": "Que se passe-t-il si j’annule mon offre payante ?",
+      "answer": "À la fin de ton abonnement (mois ou année), ta communauté passe à l’offre gratuite. Tes projets restent et continuent de tourner avec les crédits mensuels de l’offre gratuite. Les crédits achetés en pack n’expirent jamais."
     },
     {
       "question": "Comment changer ou annuler un abonnement ?",

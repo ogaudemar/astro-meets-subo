@@ -363,9 +363,9 @@
     "priceTable": {
     "comparisonTitle": "Compare all features",
     "categoryTitles": {
-        "limits": "Plan limits",
+        "limits": "Credits & limits",
         "builder": "Survey builder",
-        "responses": "Responses & AI",
+        "responses": "Responses & summaries",
         "branding": "Branding & customization",
         "engagement": "Engagement & rewards",
         "support": "Support"
@@ -373,214 +373,268 @@
     "includesLabel": "Includes:",
     "inheritsLabel": "Everything in {tier}, plus:",
     "cardFeatures": [
-        ["250 respondents / project", "Surveys, polls & quizzes", "XP system & skip logic"],
-        ["1,000 respondents / project", "More customization", "New-response notifications", "Credits for drafts, summaries & file uploads"],
-        ["10,000 respondents / project", "Advanced script building & logic", "Higher credit allowance"],
-        ["Your own bot name, avatar & bio"]
+      [
+        "100,000 credits a month, about 2,000 answers",
+        "No limit on projects or respondents",
+        "Surveys, polls & quizzes",
+        "XP system & skip logic"
+      ],
+      [
+        "700,000 credits a month, about 14,000 answers",
+        "More customization",
+        "New-response notifications",
+        "No daily limits on Drafting, Audit & summaries"
+      ],
+      [
+        "1,250,000 credits a month, about 25,000 answers",
+        "Advanced script building & logic"
+      ],
+      [
+        "Your own bot name, avatar & bio",
+        "1,250,000 credits a month"
+      ],
+      [
+        "6,000,000 credits a month, about 120,000 answers",
+        "Room for your busiest months"
+      ]
     ],
     "tiers": [
-        {
+      {
         "name": "FREE",
         "description": "For smaller servers",
         "price": "Free",
         "image": "/images/subo-neon2-100.png"
-        },
-        {
+      },
+      {
         "name": "PREMIUM",
         "description": "For power users and mid-sized servers!",
         "price": "$2.99/month<br>$29.99/year",
         "image": "/images/subo-premium-100.png"
-        },
-        {
+      },
+      {
         "name": "VIP",
         "description": "For larger servers and generous supporters!",
         "price": "$4.99/month<br>$49.99/year",
         "image": "/images/subo-vip-100.png"
-        },
-        {
+      },
+      {
         "name": "CUSTOM",
         "description": "Your own bot, avatar and description with VIP features!",
         "price": "$199/year",
         "image": "/images/custom-bot.png"
-        }
+      },
+      {
+        "name": "MAX",
+        "inherits": "VIP",
+        "description": "Every VIP feature and the most credits, for the busiest communities.",
+        "price": "$19.99/month<br>$199.99/year",
+        "image": "/images/subo-vip-100.png"
+      }
     ],
     "tableData": [
-        [
+      [
         "Support",
         "✓<br>Ticket system",
         "✓<br>Premium support",
         "✓<br>Premium support",
-        "✓<br>Premium Support"
-        ],
-        [
-        "Respondents",
-        "250 / project",
-        "1000 / project",
-        "10000 / project",
-        "10000 / project"
-        ],
-        [
-        "Answers<br><small>Answer = Respondent x Question (e.g. 60 respondents answering 5 questions = 300 answers)</small>",
-        "1,000 / project",
-        "5,000 / project",
-        "50,000 / project",
-        "50,000 / project"
-        ],
-        [
-        "Total Projects<br><small>Total projects stored. Delete old projects to stay in a smaller tier.</small>",
-        "10 / server",
-        "200 / server",
-        "400 / server",
-        "400 / server"
-        ],
-        [
-        "Active Projects<br><small>Polls and surveys open or scheduled at the same time</small>",
-        "5 / server",
-        "20 / server",
-        "40 / server",
-        "40 / server"
-        ],
-        [
+        "✓<br>Premium Support",
+        "✓<br>Premium support"
+      ],
+      [
+        "Monthly credits<br><small>Every answer uses 50 credits. Credits renew every month and don't roll over. <a href=\"#credits\">How credits work</a></small>",
+        "100,000",
+        "700,000",
+        "1,250,000",
+        "1,250,000",
+        "6,000,000"
+      ],
+      [
+        "Answers a month<br><small>About this many, paid by the monthly credits</small>",
+        "about 2,000<br><small>up to 500 a day</small>",
+        "about 14,000",
+        "about 25,000",
+        "about 25,000",
+        "about 120,000"
+      ],
+      [
+        "Projects, respondents & answers per project<br><small>No limits from December 15, 2026</small>",
+        "No limit",
+        "No limit",
+        "No limit",
+        "No limit",
+        "No limit"
+      ],
+      [
+        "More credits when you need them<br><small>Credit packs never expire. Usage-based billing is for paid plans bought in the Subo dashboard.</small>",
+        "✓<br>Credit packs",
+        "✓<br>Packs or usage-based billing",
+        "✓<br>Packs or usage-based billing",
+        "✓<br>Packs or usage-based billing",
+        "✓<br>Packs or usage-based billing"
+      ],
+      [
         "Blocks<br><small>Question and content blocks</small>",
         "10 / project",
         "30 / project",
         "50 / project",
+        "50 / project",
         "50 / project"
-        ],
-        [
+      ],
+      [
         "Remove self-promotion",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Invitation / Thank You Customization<br><small>Customize invitations (footer, thumbnail, color), results and thank you messages</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "New response Notifications<br><small>New responses posted in a private channel with optional ping</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Cloning<br><small>Duplicate your polls and surveys</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Delete some responses<br><small>Delete some or all responses from a project</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Advanced Script Builder: min/max open text length & numeric values",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Skip Logic & Conditional Rewards<br><small>Branch questions and trigger XP, roles, or achievements based on answers</small>",
         "✓",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Action Block styling<br><small>Custom images and colors on mid-survey reward blocks</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Advanced Expression Editor<br><small>Complex conditional logic for skip rules and rewards</small>",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Advanced Script Builder: customize 'Continue' button in content blocks",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
-        "Credits<br><small>Used for project drafts, open-text summaries and storing uploaded files. <a href=\"#credits\">How credits work</a></small>",
-        "10k one-off trial",
-        "✓<br>500k / mo",
-        "✓<br>1 million / mo",
-        "✓<br>1 million / mo"
-        ],
-        [
+      ],
+      [
+        "Drafting, Audit & summaries<br><small>Paid by credits. <a href=\"#credits\">How credits work</a></small>",
+        "✓<br>5 drafts, 10 audits, 1 summary a day<br><small>Deep drafts use purchased credits</small>",
+        "✓<br>No daily limit",
+        "✓<br>No daily limit",
+        "✓<br>No daily limit",
+        "✓<br>No daily limit"
+      ],
+      [
         "Role reward",
         "✗<br><small>1 role server-wise for ever answering any project</small>",
         "✓<br>project-level",
         "✓<br>project-level",
+        "✓<br>project-level",
         "✓<br>project-level"
-        ],
-        [
+      ],
+      [
         "Role rewards based on monthly XP",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "XP system<br><small>including leaderboard and up to 5 role rewards based on overall XP</small>",
         "✓",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Custom XP name, value",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Custom bot name, avatar & bio",
         "✗",
         "✗",
         "✗",
-        "✓"
-        ]
+        "✓",
+        "✗"
+      ]
     ],
     "buttonRow": [
-        {
+      {
         "text": "Free Install",
         "class": "button button--dark-accent-border",
         "href": "/invite/"
-        },
-        {
+      },
+      {
         "text": "Upgrade",
         "class": "button button--dark-premium-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        },
-        {
+      },
+      {
         "text": "Upgrade",
         "class": "button button--dark-vip-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        },
-        {
+      },
+      {
         "text": "Make It Your Own",
         "class": "button button--primary-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        }
+      },
+      {
+        "text": "From January 1",
+        "class": "button button--dark-max-border",
+        "href": "https://app.subo.gg/app/settings#plan"
+      }
     ]
     }
 ,
@@ -735,11 +789,12 @@
 
 "pricingPage": {
   "pageTitle": "Pricing & Plans for Discord Surveys & Polls | Subo",
-  "pageDescription": "Compare Subo's free and paid plans for Discord surveys, polls, and quizzes. Unlock more responses, AI summaries, XP rewards, and advanced analytics as your community grows.",
+  "pageDescription": "Compare Subo's Free, Premium, VIP and Max plans for Discord surveys, polls and quizzes. No limits on projects or respondents: every plan includes monthly credits, and answers use them.",
   "heroTitleAccent": "LEVEL UP ",
   "heroTitle": "WITH PAID PLANS",
   "heroSubtitle": "Start free. <br/> Upgrade to unlock more features and support future development.",
   "heroDescription": "Whether you're running a small group or a large, active community, Subo has the right plan for you.<br>",
+  "decemberNote": "<strong>These prices start January 1, 2027.</strong> Until then, every plan keeps its current credits: Premium includes 500,000 a month, and VIP and Custom 1,000,000. Limits on projects, respondents and answers come off on December 15. Max, credit packs and usage-based billing go on sale January 1. <a href=\"/blog/discord-survey-bot-pricing-2027/\">What's changing</a>",
   "stripeCardTitle": "STRIPE",
   "stripeCardFeatures": [
     "All tiers (including custom bots), monthly or yearly, 1 server or more",
@@ -814,19 +869,29 @@
   "credits": {
     "eyebrow": "CREDITS",
     "title": "How credits work",
-    "intro": "Credits are your community's balance for the work Subo does on your behalf beyond running your projects: drafting a project, summarizing open answers, and storing the files your members send. Every plan includes some, and each item below says what it costs.",
-    "allowanceTitle": "Credits included",
-    "allowanceNote": "Here is what each plan's credits cover if you spend them all on one thing. In practice you mix them.",
-    "coverage": "About {convoDrafts} Convo drafts, {summaries} summaries or {screenshots} screenshots",
+    "intro": "Credits are the one currency for everything Subo does for your community: the answers your members give, the action blocks that fire, Drafting, the Audit, summaries and the files members send. Every plan includes credits every month, and there are no limits on projects, respondents or answers per project.",
+    "allowanceTitle": "Monthly credits",
+    "allowanceNote": "Credits renew every month on your community's renewal day and don't roll over. Annual plans get the same monthly credits.",
+    "coverage": "About {answers} answers a month",
     "periods": {
       "once": "{credits} once, to get started",
       "monthly": "{credits} every month"
     },
     "usageTitle": "What uses credits",
     "kinds": {
+      "answers": {
+        "name": "Answers",
+        "body": "Every answer a member gives uses credits. A multi-select question counts once. Changing a poll vote the same day doesn't count again, and test answers never count. Usage is counted for the whole community, so splitting a long survey into short projects costs the same.",
+        "rate": "{answerCredits} credits per answer"
+      },
+      "actions": {
+        "name": "Action blocks",
+        "body": "An action block that fires, for example a role given at the end of a survey, uses credits too. Content blocks are free: intros, explanations and images shown without a question cost nothing, so you never have to trim a good experience to save credits.",
+        "rate": "{actionCredits} credits per action that fires"
+      },
       "ai": {
-        "name": "Drafts and summaries",
-        "body": "Let Subo draft it (<code>/draft</code> in Discord) writes a project from your request, and open-text summaries read your members' written answers for you. Like any AI tool, the cost follows the size of the job: a poll draft can take as little as {pollDraft} credits, a typical Convo draft around {convoDraft}, and a long or complex one more. A Deep draft costs more than a Quick one, and a summary of many answers more than a summary of a few."
+        "name": "Drafting, Audit and summaries",
+        "body": "Let Subo draft it (<code>/draft</code> in Discord) writes a project from your request, the Audit checks your script before members see it, and open-text summaries read your members' written answers for you. They use credits at what they cost to run, so the cost follows the size of the job: a poll draft can take as little as {pollDraft} credits, a Quick Convo draft around {convoDraft} and a summary around {summary}. A Deep draft costs more than a Quick one."
       },
       "files": {
         "name": "File uploads",
@@ -846,17 +911,62 @@
         ]
       }
     },
-    "footnote": "Need more credits than your plan includes? <a href=\"/support/\">Ask us in the Support Server</a>."
+    "more": {
+      "title": "When monthly credits run out",
+      "body": "Your community uses its monthly credits first, then earned credits, then purchased credits, then usage-based billing if you turned it on. Earned credits, like the {installGift} credits a new community gets when it installs Subo, expire after {expiryDays} days. Purchased credits never expire.",
+      "packsTitle": "Credit packs",
+      "packsBody": "One-off, and they never expire. Buy them in the Subo dashboard or the Discord store, at the same price.",
+      "packCredits": "{credits} credits",
+      "packAnswers": "about {answers} answers",
+      "billingTitle": "Usage-based billing",
+      "billingBody": "For paid plans bought in the Subo dashboard. When every credit is used, answers keep coming and are added to your next invoice, up to a spending cap you set. It's off until you turn it on.",
+      "billingRate": "{billingRate} per {million} credits",
+      "billingNotes": [
+        "That's {billingPerThousandAnswers} per 1,000 answers.",
+        "Billed per credit, never in steps: 350,000 credits used costs $1.75."
+      ]
+    },
+    "free": {
+      "title": "On the Free plan",
+      "items": [
+        "Up to {freeAnswers} answers a day are paid by the monthly credits.",
+        "Included each day: {freeDrafts} drafts, {freeAudits} audits and {freeSummaries} project summary. Deep drafts use purchased credits.",
+        "Past any of these, earned or purchased credits pay, with no daily limit.",
+        "Every Free feature stays."
+      ]
+    },
+    "members": {
+      "title": "What your members see",
+      "items": [
+        "Nothing changes while your community has credits.",
+        "If every credit is used, new members can't start a project until credits are added or renew. Anyone already answering finishes, and poll voters can still change their vote.",
+        "No project is ever closed because of usage.",
+        "Whoever pays gets a warning at 75% and 90% of the month's credits, privately, never in a public channel."
+      ]
+    },
+    "footnote": "Business, Agency and Enterprise plans are separate and don't change. <a href=\"#for-brands\">See Business plans</a>."
   },
   "faqSectionTitle": "Frequently Asked Questions",
   "faqs": [
+    {
+      "question": "Do answers really use credits?",
+      "answer": "Yes, from January 1, 2027. Every answer a member gives uses 50 credits, and so does every action block that fires. Content blocks are free, poll re-votes the same day and test answers don't count, and a multi-select question counts once. In exchange there are no limits on projects, respondents or answers per project."
+    },
+    {
+      "question": "Did Premium and VIP prices change?",
+      "answer": "No. Premium and VIP keep their price and get more credits: Premium goes from 500,000 to 700,000 credits a month, VIP from 1,000,000 to 1,250,000. Max is new, at $19.99 a month or $199.99 a year with 6,000,000 credits a month."
+    },
+    {
+      "question": "What happens when our credits run out?",
+      "answer": "Members already answering finish, and no project is closed. New members can't start until credits are added or your monthly credits renew. You can buy a credit pack in the Subo dashboard or the Discord store, or turn on usage-based billing with a spending cap if your paid plan was bought in the Subo dashboard."
+    },
     {
       "question": "How much does it cost to collect files?",
       "answer": "File uploads work on every plan. Storing a file uses your community's credits: {perMB} credits per MB, at least {min} credits per file, charged once at upload for {months} months of storage. A {ex0size} photo costs about {ex0} credits, a {ex1size} document {ex1}. A file the member removes before sending is refunded."
     },
     {
-      "question": "What happens if I cancel my premium subscription?",
-      "answer": "Once the end of your subscription period (month, year) comes, your bot will be switched back to the free version of Subo. You will still be able to use Subo, but with the limitations of the free tier.  If you have a project live, it may stop if you reach your maximum allowance for respondents or responses. If you have too many projects on your account, you may have to delete some before you are allowed to create new ones."
+      "question": "What happens if I cancel my paid plan?",
+      "answer": "At the end of your subscription period (month or year), your community moves to the Free plan. Your projects stay and keep running on the Free plan's monthly credits. Credits you bought in a pack never expire."
     },
     {
       "question": "How do I change or cancel a subscription?",

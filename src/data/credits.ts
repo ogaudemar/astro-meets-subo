@@ -4,35 +4,96 @@
 // once, for every locale. The component formats them per locale and computes the worked
 // examples from the rates, so an example can never disagree with the rate above it.
 //
-// Built to carry the pricing model in ~/.claude/plans/pricing-model.md (switch planned for
-// 2026-12-01), where credits become the one currency for usage: answers, action blocks, AI
-// and file storage, each a "usage kind" with its own rate. Moving to it should be a data
-// change here plus copy, never a redesign:
-//   - new usage kinds (`answers`, `actions`) are added to `usageKinds` with `live: false`,
-//     reviewed on a preview, then flipped on the switch date;
-//   - plan allowances change in `planAllowances` (and in the price table row, which is
-//     still hand-written in the translations: see the note there).
+// The 2027 pricing model (subo/docs/releases/2026-11-30-new-pricing-for-2027.md, revised
+// 2026-12-01; numbers confirmed by the operator in session 2026-12-01). Credits are the one
+// currency for usage: answers, action blocks that fire, Drafting/Audit/summaries and file
+// storage. The site shows it from December 2026; it starts January 1, 2027 00:00 UTC. Until
+// then the December note (`pricingPage.decemberNote`) carries the old numbers, and it comes
+// off on January 1 with the prepared commit (branch `pricing-jan-1`).
 //
-// 🔴 Every number here is a pricing claim. Change one only with the operator's explicit
-// confirmation in the session (feature-launch skill, hard rule), even when a release brief
-// states it.
-
 export type CreditPeriod = 'once' | 'monthly';
 
 export interface PlanAllowance {
-	/** Matches the price table's tier order: free, premium, vip, custom. */
-	tier: 'free' | 'premium' | 'vip' | 'custom';
+	/** Matches the price table's tier order: free, premium, vip, custom, max. */
+	tier: 'free' | 'premium' | 'vip' | 'custom' | 'max';
 	credits: number;
 	period: CreditPeriod;
 }
 
-/** Credits each plan includes. Same figures as the price table's credits row (2026-11-10). */
+/**
+ * Credits each plan includes from January 1, 2027, renewed every month on the community's
+ * renewal day, no rollover. Same figures as the price table's credits row.
+ */
 export const planAllowances: PlanAllowance[] = [
-	{ tier: 'free', credits: 10_000, period: 'once' },
-	{ tier: 'premium', credits: 500_000, period: 'monthly' },
-	{ tier: 'vip', credits: 1_000_000, period: 'monthly' },
-	{ tier: 'custom', credits: 1_000_000, period: 'monthly' },
+	{ tier: 'free', credits: 100_000, period: 'monthly' },
+	{ tier: 'premium', credits: 700_000, period: 'monthly' },
+	{ tier: 'vip', credits: 1_250_000, period: 'monthly' },
+	{ tier: 'custom', credits: 1_250_000, period: 'monthly' },
+	{ tier: 'max', credits: 6_000_000, period: 'monthly' },
 ];
+
+/** What a member's answer, or an action block that fires, uses. Content blocks are free. */
+export const usageRates = {
+	answer: 50,
+	action: 50,
+};
+
+/** Answers a credit amount pays for, at the answer rate. */
+export const answersFor = (credits: number) => Math.floor(credits / usageRates.answer);
+
+/**
+ * Credit packs: one-off, never expire. Same sizes and prices in the Subo dashboard and the
+ * Discord store (brief revision 2026-12-01: .99 prices for the Discord store).
+ */
+export const creditPacks = [
+	{ credits: 1_100_000, usd: 4.99 },
+	{ credits: 2_500_000, usd: 10.99 },
+	{ credits: 5_000_000, usd: 20.99 },
+];
+
+/** Usage-based billing: paid plans bought in the Subo dashboard, off by default, capped. */
+export const usageBilling = {
+	usdPerMillion: 5,
+};
+
+/** Free plan daily limits on what the monthly credits pay for. Past them, earned or purchased credits pay. */
+export const freeDailyLimits = {
+	answers: 500,
+	drafts: 5,
+	audits: 10,
+	summaries: 1,
+};
+
+/** Earned credits (install gift, rewards) expire after this many days. Purchased never do. */
+export const earnedCredits = {
+	installGift: 50_000,
+	expiryDays: 90,
+};
+
+/** The usage figures as `{placeholder}` values for copy, formatted for `lang`. */
+export const usageVars = (lang = 'en') => {
+	const nf = new Intl.NumberFormat(lang);
+	// Whole amounts without cents ("$5", not "$5.00"); others keep two decimals ("$0.25").
+	const usd = (n: number) =>
+		new Intl.NumberFormat(lang, {
+			style: 'currency',
+			currency: 'USD',
+			minimumFractionDigits: Number.isInteger(n) ? 0 : 2,
+		}).format(n);
+	return {
+		answerCredits: nf.format(usageRates.answer),
+		actionCredits: nf.format(usageRates.action),
+		billingRate: usd(usageBilling.usdPerMillion),
+		billingPerThousandAnswers: usd((usageBilling.usdPerMillion / 1_000_000) * usageRates.answer * 1000),
+		freeAnswers: nf.format(freeDailyLimits.answers),
+		freeDrafts: nf.format(freeDailyLimits.drafts),
+		freeAudits: nf.format(freeDailyLimits.audits),
+		freeSummaries: nf.format(freeDailyLimits.summaries),
+		installGift: nf.format(earnedCredits.installGift),
+		expiryDays: nf.format(earnedCredits.expiryDays),
+		million: nf.format(1_000_000),
+	};
+};
 
 /**
  * File storage, charged once at upload, same price on Discord and the web (operator decision
@@ -52,17 +113,15 @@ export const fileCost = (mb: number) =>
 	Math.max(fileStorage.minCreditsPerFile, Math.ceil(mb * fileStorage.creditsPerMB));
 
 /**
- * Typical AI job costs, for illustration only: they vary with the job, the way any LLM's
- * cost varies with the size of the task, and the copy says so. Operator, 2026-11-11: a poll
- * draft can take as little as ~150 credits; a Convo varies a lot with complexity. The Convo
- * and summary figures are the measured averages in ~/.claude/plans/pricing-model.md (Quick
- * draft ~600-734 credits, open-text summary ~$0.0009 x 500,000 credits/USD ~450). Refine
- * from prod data (credit_ledger by job kind) if a sharper number is ever needed.
+ * Typical Drafting and summary costs, for illustration only: they vary with the job, and the
+ * copy says so. 2027 figures: the same dollar cost buys 400,000 credits instead of 500,000,
+ * so the 2026 averages (poll draft ~150, Quick Convo draft ~700, summary ~450) scale by 0.8.
+ * The brief gives a Quick draft as "about 600 credits"; the others are the scaled averages.
  */
 export const typicalCosts = {
-	pollDraft: 150,
-	convoDraft: 700,
-	summary: 450,
+	pollDraft: 120,
+	convoDraft: 600,
+	summary: 360,
 };
 
 /**
@@ -76,15 +135,16 @@ export const roughFloor = (n: number) => {
 };
 
 /**
- * What one plan's credits cover, as `{placeholder}` values for copy: {convoDrafts},
- * {pollDrafts}, {summaries}, {screenshots} (the smallest worked file example), {photos}
- * (the largest). Each is the whole allowance spent on that one thing; copy joins them
- * with "or", never "and".
+ * What one plan's credits cover, as `{placeholder}` values for copy: {answers},
+ * {convoDrafts}, {pollDrafts}, {summaries}, {screenshots} (the smallest worked file
+ * example), {photos} (the largest). Each is the whole allowance spent on that one thing;
+ * copy joins them with "or", never "and".
  */
 export const allowanceCoverage = (credits: number, lang = 'en') => {
 	const nf = new Intl.NumberFormat(lang);
 	const files = fileStorage.examples.map(fileCost);
 	return {
+		answers: nf.format(answersFor(credits)),
 		convoDrafts: nf.format(roughFloor(credits / typicalCosts.convoDraft)),
 		pollDrafts: nf.format(roughFloor(credits / typicalCosts.pollDraft)),
 		summaries: nf.format(roughFloor(credits / typicalCosts.summary)),
@@ -116,7 +176,7 @@ export const fileCreditVars = (lang = 'en') => {
 	return vars;
 };
 
-/** {pollDraft} {convoDraft} {summary}: the typical AI job costs, formatted for `lang`. */
+/** {pollDraft} {convoDraft} {summary}: the typical Drafting and summary costs, formatted for `lang`. */
 export const typicalCostVars = (lang = 'en') => {
 	const nf = new Intl.NumberFormat(lang);
 	return {
@@ -135,9 +195,8 @@ export const fillVars = (s: string, vars: Record<string, string | number>) =>
  * `live: false` is not rendered: stage future kinds here before they launch.
  */
 export const usageKinds: { id: string; live: boolean }[] = [
+	{ id: 'answers', live: true },
+	{ id: 'actions', live: true },
 	{ id: 'ai', live: true },
 	{ id: 'files', live: true },
-	// Pricing model, 2026-12-01 (not live): 1 answer = 50 credits, 1 action block that fires = 50.
-	// { id: 'answers', live: false },
-	// { id: 'actions', live: false },
 ];

@@ -63,6 +63,7 @@
     { "tier": "Free", "tierKey": "Basic", "rpm": 60 },
     { "tier": "Premium", "tierKey": "Premium", "rpm": 300 },
     { "tier": "VIP", "tierKey": "VIP", "rpm": 600 },
+    { "tier": "Max", "tierKey": "Max", "rpm": 600 },
     { "tier": "Custom Bot", "tierKey": "CustomBot", "rpm": 1000 }
   ],
 

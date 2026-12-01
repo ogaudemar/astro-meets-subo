@@ -479,9 +479,9 @@
   "priceTable": {
     "comparisonTitle": "Alle Funktionen vergleichen",
     "categoryTitles": {
-      "limits": "Plangrenzen",
+      "limits": "Credits & Grenzen",
       "builder": "Fragebogen-Builder",
-      "responses": "Antworten & KI",
+      "responses": "Antworten & Zusammenfassungen",
       "branding": "Branding & Anpassung",
       "engagement": "Engagement & Belohnungen",
       "support": "Support"
@@ -490,23 +490,28 @@
     "inheritsLabel": "Alles in {tier}, plus:",
     "cardFeatures": [
       [
-        "250 Befragte / Projekt",
+        "100.000 Credits pro Monat, etwa 2.000 Antworten",
+        "Keine Grenze für Projekte oder Befragte",
         "Convos, Umfragen & Quiz",
         "XP-System & Sprunglogik"
       ],
       [
-        "1.000 Befragte / Projekt",
+        "700.000 Credits pro Monat, etwa 14.000 Antworten",
         "Mehr Anpassungsoptionen",
         "Benachrichtigungen bei neuen Antworten",
-        "KI-Credits für Entwürfe & Zusammenfassungen"
+        "Kein Tageslimit für Entwürfe, Audit & Zusammenfassungen"
       ],
       [
-        "10.000 Befragte / Projekt",
-        "Erweiterte Skript-Erstellung & Logik",
-        "Höheres KI-Credit-Kontingent"
+        "1.250.000 Credits pro Monat, etwa 25.000 Antworten",
+        "Erweiterte Skript-Erstellung & Logik"
       ],
       [
-        "Eigener Bot-Name, Avatar & Beschreibung"
+        "Eigener Bot-Name, Avatar & Beschreibung",
+        "1.250.000 Credits pro Monat"
+      ],
+      [
+        "6.000.000 Credits pro Monat, etwa 120.000 Antworten",
+        "Luft für deine aktivsten Monate"
       ]
     ],
     "tiers": [
@@ -533,6 +538,13 @@
         "description": "Dein eigener Bot, Avatar und Beschreibung mit VIP-Funktionen!",
         "price": "199 $/Jahr",
         "image": "/images/custom-bot.png"
+      },
+      {
+        "name": "MAX",
+        "inherits": "VIP",
+        "description": "Alle VIP-Funktionen und die meisten Credits, für die aktivsten Communitys.",
+        "price": "19,99 $/Monat<br>199,99 $/Jahr",
+        "image": "/images/subo-vip-100.png"
       }
     ],
     "tableData": [
@@ -541,46 +553,53 @@
         "✓<br>Ticket-System",
         "✓<br>Premium-Support",
         "✓<br>Premium-Support",
+        "✓<br>Premium-Support",
         "✓<br>Premium-Support"
       ],
       [
-        "Befragte",
-        "250 / Projekt",
-        "1000 / Projekt",
-        "10000 / Projekt",
-        "10000 / Projekt"
+        "Monatliche Credits<br><small>Jede Antwort verbraucht 50 Credits. Credits erneuern sich jeden Monat und werden nicht übertragen.</small>",
+        "100.000",
+        "700.000",
+        "1.250.000",
+        "1.250.000",
+        "6.000.000"
       ],
       [
-        "Antworten<br><small>Antwort = Befragter x Frage (z.B. 60 Befragte beantworten 5 Fragen = 300 Antworten)</small>",
-        "1.000 / Projekt",
-        "5.000 / Projekt",
-        "50.000 / Projekt",
-        "50.000 / Projekt"
+        "Antworten pro Monat<br><small>Ungefähr, mit den monatlichen Credits</small>",
+        "etwa 2.000<br><small>bis zu 500 pro Tag</small>",
+        "etwa 14.000",
+        "etwa 25.000",
+        "etwa 25.000",
+        "etwa 120.000"
       ],
       [
-        "Projekte gesamt<br><small>Gesamt gespeicherte Projekte. Alte Projekte löschen, um in einem kleineren Tarif zu bleiben.</small>",
-        "10 / Server",
-        "200 / Server",
-        "400 / Server",
-        "400 / Server"
+        "Projekte, Befragte & Antworten pro Projekt<br><small>Ohne Grenze ab dem 15. Dezember 2026</small>",
+        "Unbegrenzt",
+        "Unbegrenzt",
+        "Unbegrenzt",
+        "Unbegrenzt",
+        "Unbegrenzt"
       ],
       [
-        "Aktive Projekte<br><small>Gleichzeitig offene oder geplante Umfragen und Convos</small>",
-        "5 / Server",
-        "20 / Server",
-        "40 / Server",
-        "40 / Server"
+        "Mehr Credits, wenn du sie brauchst<br><small>Credit-Pakete verfallen nie. Nutzungsbasierte Abrechnung gibt es für bezahlte Pläne, die im Subo-Dashboard gekauft wurden.</small>",
+        "✓<br>Credit-Pakete",
+        "✓<br>Pakete oder nutzungsbasierte Abrechnung",
+        "✓<br>Pakete oder nutzungsbasierte Abrechnung",
+        "✓<br>Pakete oder nutzungsbasierte Abrechnung",
+        "✓<br>Pakete oder nutzungsbasierte Abrechnung"
       ],
       [
         "Blöcke<br><small>Frage- und Inhaltsblöcke</small>",
         "10 / Projekt",
         "30 / Projekt",
         "50 / Projekt",
+        "50 / Projekt",
         "50 / Projekt"
       ],
       [
         "Eigenwerbung entfernen",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -590,11 +609,13 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Benachrichtigungen bei neuen Antworten<br><small>Neue Antworten werden in einem privaten Kanal mit optionalem Ping gepostet</small>",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -604,11 +625,13 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Einige Antworten löschen<br><small>Einige oder alle Antworten eines Projekts löschen</small>",
         "✗",
+        "✓",
         "✓",
         "✓",
         "✓"
@@ -618,10 +641,12 @@
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Skip-Logik & bedingte Belohnungen<br><small>Fragen verzweigen und XP, Rollen oder Erfolge je nach Antwort auslösen</small>",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -632,12 +657,14 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "Erweiterter Ausdruckseditor<br><small>Komplexe bedingte Logik für Skip-Regeln und Belohnungen</small>",
         "✗",
         "✗",
+        "✓",
         "✓",
         "✓"
       ],
@@ -646,18 +673,21 @@
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
       ],
       [
-        "KI-Credits<br><small>Credits werden benötigt, um Entwürfe zu erstellen (in Discord mit /draft, in der Web-App oder über die API) und offene Antworten zusammenzufassen</small>",
-        "10k einmaliger Test",
-        "✓<br>500k / Monat",
-        "✓<br>1 Million / Monat",
-        "✓<br>1 Million / Monat"
+        "Entwürfe, Audit & Zusammenfassungen<br><small>Mit Credits bezahlt</small>",
+        "✓<br>5 Entwürfe, 10 Audits, 1 Zusammenfassung pro Tag<br><small>Deep-Entwürfe nutzen gekaufte Credits</small>",
+        "✓<br>Kein Tageslimit",
+        "✓<br>Kein Tageslimit",
+        "✓<br>Kein Tageslimit",
+        "✓<br>Kein Tageslimit"
       ],
       [
         "Rollen-Belohnung",
         "✗<br><small>1 Rolle serverweit für das Beantworten eines beliebigen Projekts</small>",
+        "✓<br>pro Projekt",
         "✓<br>pro Projekt",
         "✓<br>pro Projekt",
         "✓<br>pro Projekt"
@@ -667,10 +697,12 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
         "XP-System<br><small>inkl. Bestenliste und bis zu 5 Rollen-Belohnungen basierend auf Gesamt-XP</small>",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -681,6 +713,7 @@
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
       ],
       [
@@ -688,7 +721,8 @@
         "✗",
         "✗",
         "✗",
-        "✓"
+        "✓",
+        "✗"
       ]
     ],
     "buttonRow": [
@@ -710,6 +744,11 @@
       {
         "text": "Deinen eigenen Bot gestalten",
         "class": "button button--primary-border",
+        "href": "https://app.subo.gg/app/settings#plan"
+      },
+      {
+        "text": "Ab 1. Januar",
+        "class": "button button--dark-max-border",
         "href": "https://app.subo.gg/app/settings#plan"
       }
     ]
@@ -931,6 +970,7 @@
     "heroTitle": "MIT KOSTENPFLICHTIGEN PLÄNEN",
     "heroSubtitle": "Kostenlos starten. <br/> Upgrade durchführen, um mehr Funktionen freizuschalten und die zukünftige Entwicklung zu unterstützen.",
     "heroDescription": "Egal ob du eine kleine Gruppe oder eine große, aktive Community leitest: Subo hat den richtigen Plan für dich.<br>",
+    "decemberNote": "<strong>Diese Preise gelten ab dem 1. Januar 2027.</strong> Bis dahin behält jeder Plan seine aktuellen Credits: Premium hat 500.000 pro Monat, VIP und Custom 1.000.000. Die Grenzen für Projekte, Befragte und Antworten fallen am 15. Dezember weg. Max, Credit-Pakete und nutzungsbasierte Abrechnung gibt es ab dem 1. Januar.",
     "stripeCardTitle": "STRIPE",
     "stripeCardFeatures": [
       "Alle Tarife (inkl. Custom Bots), monatlich oder jährlich, 1 Server oder mehr",
@@ -949,8 +989,20 @@
     "faqSectionTitle": "Häufig gestellte Fragen",
     "faqs": [
       {
-        "question": "Was passiert, wenn ich mein Premium-Abonnement kündige?",
-        "answer": "Sobald dein Abonnementzeitraum (Monat, Jahr) endet, wird dein Bot auf die kostenlose Version von Subo umgestellt. Du kannst Subo weiterhin nutzen, jedoch mit den Einschränkungen des kostenlosen Tarifs. Wenn du ein laufendes Projekt hast, kann es gestoppt werden, wenn du deine maximale Anzahl an Befragten oder Antworten erreichst. Wenn du zu viele Projekte auf deinem Konto hast, musst du möglicherweise einige löschen, bevor du neue erstellen kannst."
+        "question": "Verbrauchen Antworten wirklich Credits?",
+        "answer": "Ja, ab dem 1. Januar 2027. Jede Antwort eines Mitglieds verbraucht 50 Credits, genau wie jeder Aktionsblock, der ausgelöst wird. Inhaltsblöcke sind kostenlos, eine geänderte Stimme am selben Tag und Testantworten zählen nicht, und eine Mehrfachauswahl-Frage zählt einmal. Dafür gibt es keine Grenzen mehr für Projekte, Befragte oder Antworten pro Projekt."
+      },
+      {
+        "question": "Ändern sich die Preise von Premium und VIP?",
+        "answer": "Nein. Premium und VIP behalten ihren Preis und bekommen mehr Credits: Premium steigt von 500.000 auf 700.000 Credits pro Monat, VIP von 1.000.000 auf 1.250.000. Max ist neu, für 19,99 $ pro Monat oder 199,99 $ pro Jahr mit 6.000.000 Credits pro Monat."
+      },
+      {
+        "question": "Was passiert, wenn die Credits aufgebraucht sind?",
+        "answer": "Mitglieder, die gerade antworten, können fertig antworten, und kein Projekt wird geschlossen. Neue Mitglieder können erst starten, wenn Credits hinzukommen oder sich deine monatlichen Credits erneuern. Du kannst ein Credit-Paket im Subo-Dashboard oder im Discord-Shop kaufen oder nutzungsbasierte Abrechnung mit Ausgabenlimit aktivieren, wenn dein bezahlter Plan im Subo-Dashboard gekauft wurde."
+      },
+      {
+        "question": "Was passiert, wenn ich meinen bezahlten Plan kündige?",
+        "answer": "Am Ende deines Abozeitraums (Monat oder Jahr) wechselt deine Community in den kostenlosen Plan. Deine Projekte bleiben und laufen mit den monatlichen Credits des kostenlosen Plans weiter. Gekaufte Credits aus einem Paket verfallen nie."
       },
       {
         "question": "Wie ändere oder kündige ich ein Abonnement?",

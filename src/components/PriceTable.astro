@@ -16,7 +16,7 @@ const includesLabel = priceTable.includesLabel ?? "";
 const inheritsLabel = priceTable.inheritsLabel ?? "";
 const cardFeatures = priceTable.cardFeatures ?? [];
 
-const tierClasses = ["tier-free", "tier-premium", "tier-vip", "tier-custom"];
+const tierClasses = ["tier-free", "tier-premium", "tier-vip", "tier-custom", "tier-max"];
 
 // Row groupings are language-independent (every locale shares the same 22-row
 // order), so the indices live here in the component. Only the titles are
@@ -40,13 +40,21 @@ const priceParts = (p) => p.split(/<br\s*\/?>/i);
 const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><path fill="#5865F2" d="M20.317 4.369A19.791 19.791 0 0 0 16.885 3.3a.08.08 0 0 0-.084.04c-.37.654-.78 1.507-1.07 2.18a18.233 18.233 0 0 0-5.462 0 12.683 12.683 0 0 0-1.088-2.18.077.077 0 0 0-.084-.04c-1.432.327-2.814.797-3.432 1.069a.073.073 0 0 0-.033.027C2.533 7.164 1.37 9.86 1.076 12.602c0 .01.002.02.007.028a19.933 19.933 0 0 0 5.993 3.03.08.08 0 0 0 .087-.027c.462-.634.874-1.304 1.226-2.01a.08.08 0 0 0-.045-.11c-.652-.247-1.274-.547-1.872-.892a.08.08 0 0 1-.008-.134c.126-.094.252-.19.372-.288a.08.08 0 0 1 .084-.01c3.927 1.793 8.18 1.793 12.062 0a.08.08 0 0 1 .085.009c.12.098.246.194.372.288a.08.08 0 0 1-.007.134 12.298 12.298 0 0 1-1.873.892.08.08 0 0 0-.044.11c.36.705.773 1.375 1.225 2.01a.08.08 0 0 0 .087.027 19.888 19.888 0 0 0 6.002-3.03.08.08 0 0 0 .007-.028c-.332-3.036-1.495-5.732-3.728-7.206a.076.076 0 0 0-.033-.027ZM8.02 13.317c-.786 0-1.432-.722-1.432-1.607 0-.885.634-1.607 1.432-1.607.805 0 1.45.73 1.432 1.607 0 .885-.634 1.607-1.432 1.607Zm7.974 0c-.786 0-1.432-.722-1.432-1.607 0-.885.634-1.607 1.432-1.607.805 0 1.45.73 1.432 1.607 0 .885-.634 1.607-1.432 1.607Z"/></svg>`;
 ---
 
+<!-- ===== Dated note (December 2026: "these prices start January 1"). Optional. ===== -->
+{translations.pricingPage?.decemberNote && (
+  <p class="dated-note" set:html={translations.pricingPage.decemberNote}></p>
+)}
+
 <!-- ===== Plan cards ===== -->
-<div class="plan-cards">
+<div class="plan-cards" style={`--tier-count: ${tiers.length}`}>
   {tiers.map((tier, i) => {
     const button = buttonRow[i];
     const pp = priceParts(tier.price);
     const feats = cardFeatures[i] ?? [];
-    const introLabel = i === 0 ? includesLabel : inheritsLabel.replace("{tier}", tiers[i - 1]?.name ?? "");
+    // A tier names the plan it builds on with `inherits` (Max builds on VIP, not on Custom,
+    // which sits before it); otherwise it is the card to its left.
+    const base = tier.inherits ?? tiers[i - 1]?.name ?? "";
+    const introLabel = i === 0 ? includesLabel : inheritsLabel.replace("{tier}", base);
     return (
       <div class={`plan-card ${tierClasses[i]}`}>
         <div class="plan-card__head">
@@ -175,10 +183,29 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
 </div>
 
 <style>
+  .dated-note {
+    max-width: 760px;
+    margin: 0 auto 2.5rem;
+    padding: 1rem 1.25rem;
+    text-align: center;
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: #e8e8ea;
+    background: rgba(255, 127, 80, 0.08);
+    border: 1px solid rgba(255, 127, 80, 0.35);
+    border-radius: 12px;
+  }
+  .dated-note :global(strong) {
+    color: #fff;
+  }
+  .dated-note :global(a) {
+    color: var(--accent);
+  }
+
   /* ===== Plan cards ===== */
   .plan-cards {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(var(--tier-count, 4), 1fr);
     gap: 1rem;
     margin: 0 auto 4rem;
   }
@@ -196,6 +223,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   .plan-card.tier-premium { border-top-color: var(--premium); }
   .plan-card.tier-vip { border-top-color: var(--yellow-vip); }
   .plan-card.tier-custom { border-top-color: var(--primary); }
+  .plan-card.tier-max { border-top-color: var(--coral); }
 
   .plan-card__head {
     display: flex;
@@ -219,6 +247,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   .plan-card__name.tier-premium { color: var(--premium); }
   .plan-card__name.tier-vip { color: var(--yellow-vip); }
   .plan-card__name.tier-custom { color: var(--primary); }
+  .plan-card__name.tier-max { color: var(--coral); }
 
   .plan-card__desc {
     font-size: 0.9rem;
@@ -333,7 +362,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   }
 
   .feature-column { width: 40%; }
-  .tier-column { width: 15%; }
+  .tier-column { width: 12%; }
 
   .th-name {
     display: block;
@@ -346,6 +375,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   .th-name.tier-premium { color: var(--premium); }
   .th-name.tier-vip { color: var(--yellow-vip); }
   .th-name.tier-custom { color: var(--primary); }
+  .th-name.tier-max { color: var(--coral); }
 
   .th-price {
     display: block;
@@ -453,6 +483,15 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
     color: black;
     background: var(--yellow-vip, #ffff00);
   }
+  .button--dark-max-border {
+    background: transparent;
+    color: white;
+    border: 1px solid var(--coral, #ff7f50);
+  }
+  .button--dark-max-border:hover {
+    color: black;
+    background: var(--coral, #ff7f50);
+  }
 
   .button-group {
     display: flex;
@@ -485,6 +524,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   .pricing-card.tier-premium { border-top-color: var(--premium); }
   .pricing-card.tier-vip { border-top-color: var(--yellow-vip); }
   .pricing-card.tier-custom { border-top-color: var(--primary); }
+  .pricing-card.tier-max { border-top-color: var(--coral); }
 
   .card-header {
     padding: 1.75rem 1.5rem;
@@ -508,6 +548,7 @@ const discordSVG = `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" 
   .card-header .tier-name.tier-premium { color: var(--premium); }
   .card-header .tier-name.tier-vip { color: var(--yellow-vip); }
   .card-header .tier-name.tier-custom { color: var(--primary); }
+  .card-header .tier-name.tier-max { color: var(--coral); }
   .card-header .tier-description {
     color: var(--grey-light);
     font-size: 0.9rem;

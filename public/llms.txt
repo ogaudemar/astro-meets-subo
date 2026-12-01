@@ -38,7 +38,7 @@ Subo runs an MCP (Model Context Protocol) server over the same API, so an AI app
 - [Get an API Key](https://app.subo.gg/app/account): Generate keys in the Community account tab, under API Access
 - [Subo Homepage](https://subo.gg/): Product overview and feature list
 - [Discord Forms](https://subo.gg/forms/): How Subo replaces a Google Form or Typeform link in a Discord server: applications, sign-ups, bug reports and feedback asked one question at a time, with skip logic, three privacy modes, role targeting, and a web link for people without a Discord account, beside the Discord post or on its own.
-- [Pricing](https://subo.gg/pricing): Plans (FREE, PREMIUM, VIP, CUSTOM) and rate limits per tier
+- [Pricing](https://subo.gg/pricing/): Plans (FREE, PREMIUM, VIP, CUSTOM, MAX) and how credits work. There are no limits on projects, open projects, respondents or answers per project (from December 15, 2026). From January 1, 2027, every answered question and every action block that fires uses 50 of the community's credits; each plan includes monthly credits, and credit packs or usage-based billing add more
 - [Blog](https://subo.gg/blog): News and updates
 
 ## Templates
@@ -93,6 +93,7 @@ nested under a community: resolve `{communityId}` first with `GET /communities`.
 
 3. **Open Project**
    - `POST /communities/{communityId}/projects/{projectId}/open`
+   - The response carries a top-level `warnings` list; read it. `no_credits` means the community has no credits left for answers: the project opens, but new members cannot start until credits are added or renew. An open is never refused for credits
    - Makes the survey live. `delivery.entry_points` lists the ways into the
      project, each with its own rule; the Discord post and the web link are on
      independently. It is a list matched on `type`: send only the entry points you
@@ -221,7 +222,7 @@ nested under a community: resolve `{communityId}` first with `GET /communities`.
    - `GET` the same path for summaries plus aggregated stats and distributions
    - `total_sessions` = respondents (same as `pagination.total` on list responses); use it
      for "how many people answered". `total_responses` = individual answers across all
-     blocks (one person answering 6 blocks counts 6); it is what the plan's response limit counts
+     blocks (one person answering 6 blocks counts 6); plans no longer limit it (from December 15, 2026), and from January 1, 2027 each answered question uses the community's credits
    - Each block carries `skipped_count`; `response_count` and every distribution percentage exclude skips
    - Distribution and ranking entries carry `display`, and each block carries
      `prompt_display` for its question text: the readable form of a member, role,
@@ -290,7 +291,7 @@ for agents but NOT canonical:
 - Always include `Idempotency-Key` on POST/PUT/DELETE operations.
 - Use webhooks instead of polling for new responses and analysis results.
 - Start with the `intent` field when creating projects — it’s the fastest way to generate high-quality surveys.
-- Handle `402` errors gracefully (insufficient bot credits for AI features).
+- Handle `402` errors gracefully (not enough credits). On drafting, audits and summaries, a `402 out_of_credits` can carry a `cap` object (`limit`, `feature`, per day or per month) naming the Free plan limit that was hit.
 
 Base URL: https://api.subo.ai
 Version: /v1/ (non-breaking changes in-place; breaking changes under /v2/)

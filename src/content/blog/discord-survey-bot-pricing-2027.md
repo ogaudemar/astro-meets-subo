@@ -1,0 +1,87 @@
+---
+title: "New Pricing for 2027: No More Limits, More Credits, and a Max Plan"
+description: "From January 1, 2027, Subo has no limits on projects, respondents or answers. Answers use credits, every plan includes more of them, Premium and VIP keep their price, and Max is new for the busiest communities."
+pubDate: Dec 1 2026
+author: Subo Team
+tags:
+  - announcement
+  - pricing
+faq:
+  - q: When does the new Subo pricing start?
+    a: "On January 1, 2027, at 00:00 UTC. Limits on projects, open projects, respondents and answers per project come off earlier, on December 15, 2026. Until January 1, every plan keeps its current credits."
+  - q: How many credits does an answer use?
+    a: "50 credits per answered question. A multi-select question counts once, an action block that fires uses 50 credits too, and content blocks are free. Changing a poll vote the same day and test answers don't count."
+  - q: Are Premium and VIP getting more expensive?
+    a: "No. Premium stays $2.99 a month and VIP $4.99 a month, and both get more credits: Premium goes from 500,000 to 700,000 credits a month, VIP from 1,000,000 to 1,250,000."
+  - q: What happens when a community runs out of credits?
+    a: "Members already answering finish, and no project is closed. New members can't start until credits are added or the monthly credits renew. A community can buy a credit pack, or turn on usage-based billing with a spending cap on a paid plan bought in the Subo dashboard."
+draft: true
+---
+
+On January 1, 2027, Subo's pricing changes. The short version: there are no limits left to keep track of, the answers your members give use credits, and every plan includes more credits than before. Premium and VIP keep their price.
+
+We're announcing it a month early so nobody finds out on the day. The new plans are already on the [pricing page](/pricing/) and in the dashboard.
+
+---
+
+## What changes, and when
+
+- **December 15, 2026:** limits on projects come off on every plan. No limit on how many projects you keep, how many are open at once, or how many respondents and answers a project gets. The only per-project limit left is the number of blocks.
+- **January 1, 2027:** answers start using credits, every plan gets its new monthly credits, and Max, credit packs and usage-based billing go on sale.
+
+Until January 1, every plan keeps the credits it has today.
+
+---
+
+## Why we changed it
+
+The old limits were hard to plan around. A survey could close in the middle of collecting because it hit 250 respondents, a busy month meant deleting old projects to make room, and none of it tracked what Subo actually does for you, which is run the answers your members give.
+
+So we dropped the limits and count the answers instead. Every answer uses 50 credits. A multi-select question counts once, changing a poll vote the same day doesn't count again, and test answers never count. Action blocks that fire, like a role given at the end of a survey, use 50 credits too. Content blocks are free, so there's no reason to cut an intro or an image to save credits.
+
+Usage is counted for the whole community, not per project. Splitting a 20-question survey into four short ones costs the same.
+
+Credits also keep paying for what they paid for before: [Drafting, the Audit and summaries](/blog/survey-audit-better-drafts-summaries/), at what they cost to run (a Quick draft is about 600 credits), and [file uploads](/blog/discord-file-uploads/).
+
+---
+
+## The 2027 plans
+
+| Plan | Price | Credits a month | About this many answers |
+|---|---|---|---|
+| Free | $0 | 100,000 | 2,000 |
+| Premium | $2.99 / month or $29.99 / year | 700,000 | 14,000 |
+| VIP | $4.99 / month or $49.99 / year | 1,250,000 | 25,000 |
+| Custom (your own branded bot) | unchanged | 1,250,000 | 25,000 |
+| **Max** (new) | $19.99 / month or $199.99 / year | 6,000,000 | 120,000 |
+
+Monthly credits renew on your community's renewal day and don't roll over. Annual plans get the same monthly credits as monthly plans.
+
+**Max** has every VIP feature and 6,000,000 credits a month. It's for communities that run surveys at scale every month, and you buy it in the Subo dashboard.
+
+**Free** now gets 100,000 credits every month instead of a one-off trial. Up to 500 answers a day come out of them, and each day includes 5 drafts, 10 audits and 1 project summary. Past those, earned or purchased credits pay, with no daily limit. New communities also get 50,000 credits when they install Subo.
+
+Business, Agency and Enterprise plans are separate and don't change.
+
+---
+
+## When credits run out
+
+Your community uses its monthly credits first, then earned credits (they expire after 90 days), then purchased credits, which never expire. After that there are two ways to keep going:
+
+- **Credit packs**, one-off, in the Subo dashboard or the Discord store, at the same price: 1,100,000 credits for $4.99, 2,500,000 for $10.99, or 5,000,000 for $20.99.
+- **Usage-based billing**, for paid plans bought in the Subo dashboard. Answers keep coming and go on your next invoice at $5 per 1,000,000 credits (that's $0.25 per 1,000 answers), up to a spending cap you set. It's off until you turn it on.
+
+You'll see it coming. The dashboard shows how many credits your community has used this month and where it's heading, a banner appears from 75%, and whoever pays gets a private warning at 75% and 90%, in Discord or by email, never in a public channel.
+
+If every credit is used anyway, nothing breaks for the people already answering. They finish, poll voters can still change their vote, and no project is closed. New members see that the project isn't taking new answers right now, until credits are added or renew. The message doesn't mention credits or plans.
+
+---
+
+## Check your numbers before January
+
+In the dashboard, **Settings → Plan & Usage** has a card called "Your usage under the new plan". It shows what your community's answers this month would use under the 2027 pricing, without counting anything against you yet. If the number is bigger than your plan, you have a month to pick the plan or pack that fits.
+
+All the details, including what each kind of usage costs, are on the [pricing page](/pricing/#credits). Questions: ask us in the [Support Server](/support/).
+
+*Subo is a survey and poll bot for Discord communities, with a web app for everyone else. [Add it to your server](/invite/) for free.*

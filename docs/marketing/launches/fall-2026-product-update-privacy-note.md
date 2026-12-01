@@ -5,6 +5,10 @@ issue of the monthly newsletter, E002, covering everything since the S1/S2 campa
 Operator decision 2026-11-24: no separate message to admins about the policy change; this
 note in the update is the "more prominent notice" the Privacy Policy promises.
 
+**Folded into the December campaign (2026-12-01):** the body that ships is
+`subo/campaigns/release-recap-2026-12.md` (pricing heads-up, fall releases, then this note,
+shortened). The versions below are the long form.
+
 Source of truth for every number: `/privacy/` (Data Retention) as of November 24, 2026,
 and the announcement post `/blog/privacy-policy-data-retention-update/`. Publish the site
 first: the link must resolve before this goes out.

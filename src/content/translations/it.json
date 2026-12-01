@@ -351,9 +351,9 @@
     "priceTable": {
     "comparisonTitle": "Confronta tutte le funzionalità",
     "categoryTitles": {
-        "limits": "Limiti del piano",
+        "limits": "Crediti & limiti",
         "builder": "Generatore di sondaggi",
-        "responses": "Risposte & IA",
+        "responses": "Risposte & riepiloghi",
         "branding": "Branding & personalizzazione",
         "engagement": "Coinvolgimento & premi",
         "support": "Supporto"
@@ -361,214 +361,268 @@
     "includesLabel": "Include:",
     "inheritsLabel": "Tutto in {tier}, più:",
     "cardFeatures": [
-        ["250 rispondenti / progetto", "Sondaggi, votazioni & quiz", "Sistema XP & logica di salto"],
-        ["1.000 rispondenti / progetto", "Maggiore personalizzazione", "Notifiche nuove risposte", "Crediti IA per bozze & riepiloghi"],
-        ["10.000 rispondenti / progetto", "Creazione di script avanzati & logica", "Crediti IA più elevati"],
-        ["Il tuo nome bot, avatar & bio"]
+      [
+        "100.000 crediti al mese, circa 2.000 risposte",
+        "Nessun limite di progetti o rispondenti",
+        "Sondaggi, votazioni & quiz",
+        "Sistema XP & logica di salto"
+      ],
+      [
+        "700.000 crediti al mese, circa 14.000 risposte",
+        "Maggiore personalizzazione",
+        "Notifiche nuove risposte",
+        "Nessun limite giornaliero per bozze, Audit & riepiloghi"
+      ],
+      [
+        "1.250.000 crediti al mese, circa 25.000 risposte",
+        "Creazione di script avanzati & logica"
+      ],
+      [
+        "Il tuo nome bot, avatar & bio",
+        "1.250.000 crediti al mese"
+      ],
+      [
+        "6.000.000 crediti al mese, circa 120.000 risposte",
+        "Spazio per i tuoi mesi più intensi"
+      ]
     ],
     "tiers": [
-        {
+      {
         "name": "GRATIS",
         "description": "Per server più piccoli",
         "price": "Gratis",
         "image": "/images/subo-neon2-100.png"
-        },
-        {
+      },
+      {
         "name": "PREMIUM",
         "description": "Per utenti avanzati e server di medie dimensioni!",
         "price": "$2,99/mese<br>$29,99/anno",
         "image": "/images/subo-premium-100.png"
-        },
-        {
+      },
+      {
         "name": "VIP",
         "description": "Per server più grandi e sostenitori generosi!",
         "price": "$4,99/mese<br>$49,99/anno",
         "image": "/images/subo-vip-100.png"
-        },
-        {
+      },
+      {
         "name": "CUSTOM",
         "description": "Il tuo bot con avatar e descrizione personalizzati e funzionalità VIP!",
         "price": "$199/anno",
         "image": "/images/custom-bot.png"
-        }
+      },
+      {
+        "name": "MAX",
+        "inherits": "VIP",
+        "description": "Tutte le funzionalità VIP e il maggior numero di crediti, per le community più attive.",
+        "price": "$19,99/mese<br>$199,99/anno",
+        "image": "/images/subo-vip-100.png"
+      }
     ],
     "tableData": [
-        [
+      [
         "Supporto",
         "✓<br>Sistema di ticket",
         "✓<br>Supporto premium",
         "✓<br>Supporto premium",
-        "✓<br>Supporto Premium"
-        ],
-        [
-        "Rispondenti",
-        "250 / progetto",
-        "1000 / progetto",
-        "10000 / progetto",
-        "10000 / progetto"
-        ],
-        [
-        "Risposte<br><small>Risposta = Rispondente x Domanda (es. 60 rispondenti che rispondono a 5 domande = 300 risposte)</small>",
-        "1.000 / progetto",
-        "5.000 / progetto",
-        "50.000 / progetto",
-        "50.000 / progetto"
-        ],
-        [
-        "Progetti totali<br><small>Totale sondaggi e votazioni archiviati. Elimina i vecchi progetti per rimanere in un livello inferiore.</small>",
-        "10 / server",
-        "200 / server",
-        "400 / server",
-        "400 / server"
-        ],
-        [
-        "Progetti attivi<br><small>Sondaggi e votazioni aperti o pianificati contemporaneamente</small>",
-        "5 / server",
-        "20 / server",
-        "40 / server",
-        "40 / server"
-        ],
-        [
+        "✓<br>Supporto Premium",
+        "✓<br>Supporto premium"
+      ],
+      [
+        "Crediti mensili<br><small>Ogni risposta usa 50 crediti. I crediti si rinnovano ogni mese e non si accumulano.</small>",
+        "100.000",
+        "700.000",
+        "1.250.000",
+        "1.250.000",
+        "6.000.000"
+      ],
+      [
+        "Risposte al mese<br><small>Circa, con i crediti mensili</small>",
+        "circa 2.000<br><small>fino a 500 al giorno</small>",
+        "circa 14.000",
+        "circa 25.000",
+        "circa 25.000",
+        "circa 120.000"
+      ],
+      [
+        "Progetti, rispondenti & risposte per progetto<br><small>Nessun limite dal 15 dicembre 2026</small>",
+        "Nessun limite",
+        "Nessun limite",
+        "Nessun limite",
+        "Nessun limite",
+        "Nessun limite"
+      ],
+      [
+        "Più crediti quando servono<br><small>I pacchetti di crediti non scadono mai. La fatturazione a consumo è per i piani a pagamento acquistati nella dashboard di Subo.</small>",
+        "✓<br>Pacchetti di crediti",
+        "✓<br>Pacchetti o fatturazione a consumo",
+        "✓<br>Pacchetti o fatturazione a consumo",
+        "✓<br>Pacchetti o fatturazione a consumo",
+        "✓<br>Pacchetti o fatturazione a consumo"
+      ],
+      [
         "Blocchi<br><small>Blocchi domanda e di contenuto</small>",
         "10 / progetto",
         "30 / progetto",
         "50 / progetto",
+        "50 / progetto",
         "50 / progetto"
-        ],
-        [
+      ],
+      [
         "Rimuovi auto-promozione",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Personalizzazione invito / ringraziamento<br><small>Personalizza inviti (footer, miniatura, colore), risultati e messaggi di ringraziamento</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Notifiche nuove risposte<br><small>Nuove risposte pubblicate in un canale privato con ping opzionale</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Clonazione<br><small>Duplica i tuoi sondaggi e votazioni</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Elimina alcune risposte<br><small>Elimina alcune o tutte le risposte da un sondaggio o votazione</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Script Builder avanzato: lunghezza min/max testo aperto e valori numerici",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Logica di salto e ricompense condizionali<br><small>Ramifica le domande e attiva XP, ruoli o obiettivi in base alle risposte</small>",
         "✓",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Stile dei blocchi di azione<br><small>Immagini e colori personalizzati sui blocchi di ricompensa a metà sondaggio</small>",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Editor di espressioni avanzato<br><small>Logica condizionale complessa per regole di salto e ricompense</small>",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Script Builder avanzato: personalizzare il pulsante 'Continua' nei blocchi di contenuto",
         "✗",
         "✗",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
-        "Crediti IA<br><small>I crediti sono necessari per generare bozze di sondaggi con /draft e per riassumere le risposte aperte</small>",
-        "10k prova una tantum",
-        "✓<br>500k / mese",
-        "✓<br>1 milione / mese",
-        "✓<br>1 milione / mese"
-        ],
-        [
+      ],
+      [
+        "Bozze, Audit & riepiloghi<br><small>Pagati con i crediti</small>",
+        "✓<br>5 bozze, 10 audit, 1 riepilogo al giorno<br><small>Le bozze Deep usano crediti acquistati</small>",
+        "✓<br>Nessun limite giornaliero",
+        "✓<br>Nessun limite giornaliero",
+        "✓<br>Nessun limite giornaliero",
+        "✓<br>Nessun limite giornaliero"
+      ],
+      [
         "Ricompensa ruolo",
         "✗<br><small>1 ruolo per server per aver risposto a qualsiasi progetto</small>",
         "✓<br>a livello di progetto",
         "✓<br>a livello di progetto",
+        "✓<br>a livello di progetto",
         "✓<br>a livello di progetto"
-        ],
-        [
+      ],
+      [
         "Ricompense ruolo basate su XP mensili",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Sistema XP<br><small>inclusa classifica e fino a 5 ricompense ruolo basate su XP totali</small>",
         "✓",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Nome e valore XP personalizzati",
         "✗",
         "✓",
         "✓",
+        "✓",
         "✓"
-        ],
-        [
+      ],
+      [
         "Nome, avatar e bio del bot personalizzati",
         "✗",
         "✗",
         "✗",
-        "✓"
-        ]
+        "✓",
+        "✗"
+      ]
     ],
     "buttonRow": [
-        {
+      {
         "text": "Installa Gratis",
         "class": "button button--dark-accent-border",
         "href": "/invite/"
-        },
-        {
+      },
+      {
         "text": "Aggiorna",
         "class": "button button--dark-premium-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        },
-        {
+      },
+      {
         "text": "Aggiorna",
         "class": "button button--dark-vip-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        },
-        {
+      },
+      {
         "text": "Personalizzalo",
         "class": "button button--primary-border",
         "href": "https://app.subo.gg/app/settings#plan"
-        }
+      },
+      {
+        "text": "Dal 1° gennaio",
+        "class": "button button--dark-max-border",
+        "href": "https://app.subo.gg/app/settings#plan"
+      }
     ]
     }
 ,
@@ -704,6 +758,7 @@
   "heroTitle": "CON I PIANI A PAGAMENTO",
   "heroSubtitle": "Inizia gratis. <br/> Aggiorna per sbloccare più funzionalità e supportare lo sviluppo futuro.",
   "heroDescription": "Che tu gestisca un piccolo gruppo o una community grande e attiva, Subo ha il piano giusto per te.<br>",
+  "decemberNote": "<strong>Questi prezzi partono dal 1° gennaio 2027.</strong> Fino ad allora ogni piano mantiene i crediti attuali: Premium include 500.000 crediti al mese, VIP e Custom 1.000.000. I limiti di progetti, rispondenti e risposte vengono rimossi il 15 dicembre. Max, i pacchetti di crediti e la fatturazione a consumo sono in vendita dal 1° gennaio.",
   "stripeCardTitle": "STRIPE",
   "stripeCardFeatures": [
     "Tutti i livelli (inclusi bot personalizzati), mensili o annuali, 1 server o più",
@@ -722,8 +777,20 @@
   "faqSectionTitle": "Domande Frequenti",
   "faqs": [
     {
-      "question": "Cosa succede se cancello il mio abbonamento premium?",
-      "answer": "Una volta giunta la fine del periodo di abbonamento (mensile, annuale), il bot tornerà alla versione gratuita di Subo. Potrai comunque usare Subo, ma con le limitazioni del livello gratuito. Se hai un progetto attivo, potrebbe interrompersi se raggiungi il numero massimo di rispondenti o risposte. Se hai troppi progetti sul tuo account, potresti dover eliminarne alcuni prima di poterne creare di nuovi."
+      "question": "Le risposte usano davvero i crediti?",
+      "answer": "Sì, dal 1° gennaio 2027. Ogni risposta di un membro usa 50 crediti, come ogni blocco azione che si attiva. I blocchi di contenuto sono gratuiti, cambiare voto nello stesso giorno e le risposte di prova non contano, e una domanda a scelta multipla conta una volta sola. In cambio non ci sono più limiti di progetti, rispondenti o risposte per progetto."
+    },
+    {
+      "question": "I prezzi di Premium e VIP cambiano?",
+      "answer": "No. Premium e VIP mantengono il prezzo e ricevono più crediti: Premium passa da 500.000 a 700.000 crediti al mese, VIP da 1.000.000 a 1.250.000. Max è nuovo, a $19,99 al mese o $199,99 all'anno, con 6.000.000 crediti al mese."
+    },
+    {
+      "question": "Cosa succede quando i crediti finiscono?",
+      "answer": "I membri che stanno già rispondendo finiscono, e nessun progetto viene chiuso. I nuovi membri non possono iniziare finché non vengono aggiunti crediti o i crediti mensili si rinnovano. Puoi acquistare un pacchetto di crediti nella dashboard di Subo o nello store di Discord, oppure attivare la fatturazione a consumo con un tetto di spesa se il tuo piano a pagamento è stato acquistato nella dashboard di Subo."
+    },
+    {
+      "question": "Cosa succede se cancello il mio piano a pagamento?",
+      "answer": "Alla fine del periodo di abbonamento (mese o anno), la tua community passa al piano gratuito. I tuoi progetti restano e continuano a funzionare con i crediti mensili del piano gratuito. I crediti acquistati in un pacchetto non scadono mai."
     },
     {
       "question": "Come modifico o cancello un abbonamento?",

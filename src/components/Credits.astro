@@ -7,14 +7,14 @@
 // A locale with no `credits` key renders nothing, same convention as BusinessPlans.
 import {
 	planAllowances, fileStorage, usageKinds, fileCreditVars, typicalCostVars, allowanceCoverage,
-	fillVars as fill,
+	usageVars, creditPacks, answersFor, fillVars as fill,
 } from '../data/credits';
 
 const { credits, tierNames = [], lang = 'en' } = Astro.props;
 
 const nf = new Intl.NumberFormat(lang);
 
-const tierOrder = ['free', 'premium', 'vip', 'custom'];
+const tierOrder = ['free', 'premium', 'vip', 'custom', 'max'];
 const allowances = planAllowances.map((a) => ({
 	name: tierNames[tierOrder.indexOf(a.tier)] ?? a.tier,
 	amount: fill(credits?.periods?.[a.period] ?? '{credits}', { credits: nf.format(a.credits) }),
@@ -25,13 +25,24 @@ const allowances = planAllowances.map((a) => ({
 
 const fileVars = fileCreditVars(lang);
 const aiVars = typicalCostVars(lang);
+const uVars = usageVars(lang);
+const usd = new Intl.NumberFormat(lang, { style: 'currency', currency: 'USD' });
+
+// Credit packs and usage-based billing: copy under `credits.more`, numbers from credits.ts.
+const more = credits?.more;
+const packs = creditPacks.map((p) => ({
+	credits: fill(more?.packCredits ?? '{credits}', { credits: nf.format(p.credits) }),
+	price: usd.format(p.usd),
+	answers: fill(more?.packAnswers ?? '', { answers: nf.format(answersFor(p.credits)) }),
+}));
+const fillList = (list?: string[]) => (list ?? []).map((n) => fill(n, uVars));
 
 const kinds = usageKinds
 	.filter((k) => k.live && credits?.kinds?.[k.id])
 	.map((k) => {
 		const copy = credits.kinds[k.id];
 		const isFiles = k.id === 'files';
-		const vars = isFiles ? fileVars : k.id === 'ai' ? aiVars : {};
+		const vars = isFiles ? fileVars : k.id === 'ai' ? { ...uVars, ...aiVars } : uVars;
 		return {
 			id: k.id,
 			name: copy.name,
@@ -98,6 +109,51 @@ const kinds = usageKinds
 			))}
 		</div>
 
+		{more && (
+			<div class="credits__more">
+				<h3 class="credits__subhead">{more.title}</h3>
+				<p class="credits__more-body" set:html={fill(more.body, uVars)}></p>
+				<div class="credits__more-grid">
+					<div class="credits-kind credits-kind--packs">
+						<h4 class="credits-kind__name">{more.packsTitle}</h4>
+						<p class="credits-kind__body" set:html={fill(more.packsBody, uVars)}></p>
+						<ul class="credits__packs">
+							{packs.map((p) => (
+								<li>
+									<span class="credits__pack-amount">{p.credits}</span>
+									<span class="credits__pack-answers">{p.answers}</span>
+									<span class="credits-kind__cost">{p.price}</span>
+								</li>
+							))}
+						</ul>
+					</div>
+					<div class="credits-kind credits-kind--billing">
+						<h4 class="credits-kind__name">{more.billingTitle}</h4>
+						<p class="credits-kind__body" set:html={fill(more.billingBody, uVars)}></p>
+						{more.billingRate && <p class="credits-kind__rate">{fill(more.billingRate, uVars)}</p>}
+						{more.billingNotes && (
+							<ul class="credits-kind__notes">
+								{fillList(more.billingNotes).map((n) => <li set:html={n}></li>)}
+							</ul>
+						)}
+					</div>
+				</div>
+			</div>
+		)}
+
+		{(credits.free || credits.members) && (
+			<div class="credits__more-grid credits__more-grid--plain">
+				{[credits.free, credits.members].filter(Boolean).map((block) => (
+					<div class="credits__panel">
+						<h3 class="credits__subhead credits__subhead--left">{block.title}</h3>
+						<ul class="credits-kind__notes">
+							{fillList(block.items).map((n) => <li set:html={n}></li>)}
+						</ul>
+					</div>
+				))}
+			</div>
+		)}
+
 		{credits.footnote && <p class="credits__footnote" set:html={credits.footnote}></p>}
 	</div>
 </section>
@@ -163,9 +219,9 @@ const kinds = usageKinds
 		margin: 0 auto;
 		padding: 0;
 		display: grid;
-		grid-template-columns: repeat(4, 1fr);
+		grid-template-columns: repeat(5, 1fr);
 		gap: 0.75rem;
-		max-width: 900px;
+		max-width: 1000px;
 	}
 	.credits__plan {
 		display: flex;
@@ -219,9 +275,6 @@ const kinds = usageKinds
 		border-top: 3px solid var(--primary);
 		border-radius: 16px;
 		padding: 1.5rem 1.5rem 1.25rem;
-	}
-	.credits-kind--files {
-		border-top-color: var(--accent);
 	}
 	.credits-kind__name {
 		font-family: "IBM Plex Mono", "Source Code Pro", monospace;
@@ -291,6 +344,68 @@ const kinds = usageKinds
 		font-weight: 700;
 	}
 
+	.credits-kind--answers,
+	.credits-kind--packs {
+		border-top-color: var(--accent);
+	}
+	.credits-kind--files {
+		border-top-color: var(--premium);
+	}
+	.credits-kind--billing {
+		border-top-color: var(--coral);
+	}
+
+	.credits__more {
+		margin-top: 3rem;
+	}
+	.credits__more-body {
+		max-width: 680px;
+		margin: 0 auto 1.5rem;
+		text-align: center;
+		font-size: 0.95rem;
+		color: #e8e8ea;
+		line-height: 1.6;
+	}
+	.credits__more-grid {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+		gap: 1.25rem;
+		max-width: 1000px;
+		margin: 0 auto;
+		align-items: start;
+	}
+	.credits__more-grid--plain {
+		margin-top: 2.5rem;
+	}
+	.credits__panel {
+		padding: 0 0.25rem;
+	}
+	.credits__subhead--left {
+		text-align: left;
+	}
+	.credits__packs {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	.credits__packs li {
+		display: grid;
+		grid-template-columns: 1fr auto auto;
+		gap: 1rem;
+		align-items: baseline;
+		font-size: 0.9rem;
+		color: #e8e8ea;
+		padding: 0.4rem 0;
+		border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+	}
+	.credits__pack-amount {
+		color: #fff;
+	}
+	.credits__pack-answers {
+		font-size: 0.8rem;
+		color: var(--grey-light);
+	}
+
 	.credits__footnote {
 		max-width: 640px;
 		margin: 2rem auto 0;
@@ -309,6 +424,9 @@ const kinds = usageKinds
 		}
 		.credits__plans {
 			grid-template-columns: repeat(2, 1fr);
+		}
+		.credits__more-grid {
+			grid-template-columns: 1fr;
 		}
 	}
 	@media (max-width: 380px) {
