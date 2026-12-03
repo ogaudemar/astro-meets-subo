@@ -569,15 +569,15 @@
         "✓<br>No daily limit"
       ],
       [
-        "Role reward",
-        "✓<br>project-level",
-        "✓<br>project-level",
-        "✓<br>project-level",
-        "✓<br>project-level",
-        "✓<br>project-level"
+        "Role reward (project-level)",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓"
       ],
       [
-        "Role rewards based on monthly XP",
+        "Role rewards (based on monthly XP)",
         "✓",
         "✓",
         "✓",

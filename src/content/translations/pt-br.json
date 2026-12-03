@@ -557,15 +557,15 @@
         "✓<br>Sem limite diário"
       ],
       [
-        "Recompensa de cargo",
-        "✓<br>por projeto",
-        "✓<br>por projeto",
-        "✓<br>por projeto",
-        "✓<br>por projeto",
-        "✓<br>por projeto"
+        "Recompensa de cargo (por projeto)",
+        "✓",
+        "✓",
+        "✓",
+        "✓",
+        "✓"
       ],
       [
-        "Recompensas de cargo por XP mensal",
+        "Recompensas de cargo (por XP mensal)",
         "✓",
         "✓",
         "✓",
