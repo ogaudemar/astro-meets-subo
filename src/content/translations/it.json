@@ -370,7 +370,7 @@
       [
         "700.000 crediti al mese, circa 14.000 risposte",
         "Maggiore personalizzazione",
-        "Notifiche nuove risposte",
+        "Notifiche nuove risposte a qualsiasi ruolo, con ping",
         "Nessun limite giornaliero per bozze, Audit & riepiloghi"
       ],
       [
@@ -485,16 +485,16 @@
         "✓"
       ],
       [
-        "Notifiche nuove risposte<br><small>Nuove risposte pubblicate in un canale privato con ping opzionale</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "Notifiche nuove risposte<br><small>Ogni nuova risposta viene pubblicata in un canale o thread</small>",
+        "✓<br>Autore, amministratori o tutti",
+        "✓<br>Qualsiasi ruolo, con ping",
+        "✓<br>Qualsiasi ruolo, con ping",
+        "✓<br>Qualsiasi ruolo, con ping",
+        "✓<br>Qualsiasi ruolo, con ping"
       ],
       [
         "Clonazione<br><small>Duplica i tuoi sondaggi e votazioni</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -502,7 +502,7 @@
       ],
       [
         "Elimina alcune risposte<br><small>Elimina alcune o tutte le risposte da un sondaggio o votazione</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -558,7 +558,7 @@
       ],
       [
         "Ricompensa ruolo",
-        "✗<br><small>1 ruolo per server per aver risposto a qualsiasi progetto</small>",
+        "✓<br>a livello di progetto",
         "✓<br>a livello di progetto",
         "✓<br>a livello di progetto",
         "✓<br>a livello di progetto",
@@ -566,7 +566,7 @@
       ],
       [
         "Ricompense ruolo basate su XP mensili",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",

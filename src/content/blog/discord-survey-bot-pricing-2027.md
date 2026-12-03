@@ -13,6 +13,8 @@ faq:
     a: "50 credits per answered question. A multi-select question counts once, an action block that fires uses 50 credits too, and content blocks are free. Changing a poll vote the same day and test answers don't count."
   - q: Are Premium and VIP getting more expensive?
     a: "No. Premium stays $2.99 a month and VIP $4.99 a month, and both get more credits: Premium goes from 500,000 to 700,000 credits a month, VIP from 1,000,000 to 1,250,000."
+  - q: Which features moved to the Free plan?
+    a: "New response notifications (to the author, the admins or everyone), role rewards, monthly XP roles, cloning and deleting answers are on every plan, Free included. Notifications to any other role, and pings, stay on Premium and up."
   - q: What happens when a community runs out of credits?
     a: "Members already answering finish, and no project is closed. New members can't start until credits are added or the monthly credits renew. A community can buy a credit pack, or turn on usage-based billing with a spending cap on a paid plan bought in the Subo dashboard."
 draft: true
@@ -61,7 +63,19 @@ Monthly credits renew on your community's renewal day and don't roll over. Annua
 
 **Free** now gets 100,000 credits every month instead of a one-off trial. Up to 500 answers a day come out of them, and each day includes 5 drafts, 10 audits and 1 project summary. Past those, earned or purchased credits pay, with no daily limit. New communities also get 50,000 credits when they install Subo.
 
-Business, Agency and Enterprise plans are separate and don't change.
+---
+
+## More of Subo is free
+
+Five features that used to need Premium are now on every plan, Free included, and they don't wait for January:
+
+- **New response notifications:** a message in a channel or thread each time someone completes a project, sent to the project's author, the admins or everyone.
+- **Role rewards:** a Discord role for everyone who completes a project or a `/poll`.
+- **Monthly XP roles:** roles earned on the XP members gained this month, not only on their total.
+- **Cloning:** copy a project, with its script and settings, into a new one.
+- **Deleting answers:** remove all of a project's answers, or one person's, and keep the project.
+
+Sending notifications to any other role, and pinging the people who receive them, stay on Premium and up. Paid plans are now about more credits and more customization.
 
 ---
 

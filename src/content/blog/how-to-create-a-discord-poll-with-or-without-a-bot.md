@@ -109,7 +109,7 @@ Scoring switches on by itself as soon as you set `correct` or `scores`.
 
 **Rewards**
 
-- **`role_reward`** *(Premium)*: grant a role to participants to all completers (you can grant it conditionally based on how they answered.
+- **`role_reward`**: grant a role to everyone who completes the poll (you can grant it conditionally based on how they answered).
 - **`xp`**: award XP, either a flat amount or based on the score / correct answers.
 
 **Appearance and branding**

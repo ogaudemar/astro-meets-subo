@@ -57,9 +57,9 @@ Standard Leaderboards show total XP since "Forever". Monthly XP leaderboards res
 
 The leaderboard is shareable with the rest of the community: members can use the /leaderboard command to see their rank, or you can post it in a channel to celebrate your most active community members.
 
-Standard Leaderboards are available on all plans, Monthly Leaderboards are for Premium and above plans.
+Both leaderboards, all-time and monthly, are available on every plan, Free included.
 
-### 4. Per-Survey Role Rewards (Premium)
+### 4. Per-Survey Role Rewards
 
 Beyond the XP system, Subo lets you attach a specific role reward to any individual survey or poll. Complete this particular survey → get this particular role.
 
@@ -141,7 +141,7 @@ If you want the mechanics rather than the theory, three recipes wire XP into a w
 
 ## Getting Started
 
-The XP system is available on all plans (including free). Custom XP names, values, and role rewards for monthly XP require Premium or above. Per-survey role rewards require Premium or above.
+The XP system is available on every plan, Free included, and so are the monthly leaderboard, role rewards for monthly XP and per-survey role rewards. Custom XP names and values require Premium or above.
 
 **[Add Subo to your Discord server →](/invite/)**
 

@@ -497,7 +497,7 @@
       [
         "700.000 créditos al mes, unas 14.000 respuestas",
         "Más personalización",
-        "Notificaciones de nuevas respuestas",
+        "Notificaciones de nuevas respuestas a cualquier rol, con ping",
         "Sin límite diario de borradores, Audit y resúmenes"
       ],
       [
@@ -612,16 +612,16 @@
         "✓"
       ],
       [
-        "Notificaciones de nuevas respuestas<br><small>Nuevas respuestas publicadas en un canal privado con ping opcional</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "Notificaciones de nuevas respuestas<br><small>Cada nueva respuesta se publica en un canal o hilo</small>",
+        "✓<br>Autor, admins o todos",
+        "✓<br>Cualquier rol, con ping",
+        "✓<br>Cualquier rol, con ping",
+        "✓<br>Cualquier rol, con ping",
+        "✓<br>Cualquier rol, con ping"
       ],
       [
         "Clonar<br><small>Duplica tus votaciones y Convos</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -629,7 +629,7 @@
       ],
       [
         "Eliminar algunas respuestas<br><small>Elimina algunas o todas las respuestas de un proyecto</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -685,7 +685,7 @@
       ],
       [
         "Recompensa de rol",
-        "✗<br><small>1 rol por servidor para quien responda cualquier proyecto</small>",
+        "✓<br>por proyecto",
         "✓<br>por proyecto",
         "✓<br>por proyecto",
         "✓<br>por proyecto",
@@ -693,7 +693,7 @@
       ],
       [
         "Recompensas de rol según XP mensual",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -1956,7 +1956,7 @@
       },
       {
         "q": "¿Es gratis un bot de formularios para Discord?",
-        "a": "Subo tiene un plan gratuito que cubre 250 participantes por proyecto, con lógica de salto y sistema de XP. Los planes de pago suben el límite de participantes y añaden créditos de IA, más personalización y avisos de nuevas respuestas."
+        "a": "Sí. El plan gratuito de Subo incluye lógica de salto, el sistema de XP, recompensas de rol y avisos de nuevas respuestas. Los planes de pago añaden más créditos, más personalización y avisos a cualquier rol, con ping."
       },
       {
         "q": "¿Un formulario de Discord puede ser anónimo?",
@@ -2182,7 +2182,7 @@
           {
             "emoji": "🏆",
             "title": "Clasificación mensual",
-            "desc": "Los servidores Premium y superiores reciben una clasificación mensual de XP publicada automáticamente en Discord. Ordena a tus miembros más activos."
+            "desc": "Todos los servidores tienen una clasificación mensual de XP que se reinicia cada mes, en Discord con /leaderboard y en la web. Ordena a tus miembros más activos."
           },
           {
             "emoji": "🎭",

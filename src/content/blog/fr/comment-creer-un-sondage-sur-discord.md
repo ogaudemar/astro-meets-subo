@@ -112,7 +112,7 @@ La notation s'active toute seule dès que tu renseignes `correct` ou `scores`.
 
 **Récompenses**
 
-- **`role_reward`** *(Premium)* : attribue un rôle aux participants, éventuellement selon leurs réponses.
+- **`role_reward`** : attribue un rôle aux participants, éventuellement selon leurs réponses.
 - **`xp`** : distribue de l'XP, soit un montant fixe, soit calculé sur le score ou les bonnes réponses.
 
 **Apparence et personnalisation**

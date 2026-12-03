@@ -382,7 +382,7 @@
       [
         "700,000 credits a month, about 14,000 answers",
         "More customization",
-        "New-response notifications",
+        "New-response notifications to any role, with pings",
         "No daily limits on Drafting, Audit & summaries"
       ],
       [
@@ -497,16 +497,16 @@
         "✓"
       ],
       [
-        "New response Notifications<br><small>New responses posted in a private channel with optional ping</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "New response Notifications<br><small>Each new response posted in a channel or thread</small>",
+        "✓<br>Author, admins or everyone",
+        "✓<br>Any role, with pings",
+        "✓<br>Any role, with pings",
+        "✓<br>Any role, with pings",
+        "✓<br>Any role, with pings"
       ],
       [
         "Cloning<br><small>Duplicate your polls and surveys</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -514,7 +514,7 @@
       ],
       [
         "Delete some responses<br><small>Delete some or all responses from a project</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -570,7 +570,7 @@
       ],
       [
         "Role reward",
-        "✗<br><small>1 role server-wise for ever answering any project</small>",
+        "✓<br>project-level",
         "✓<br>project-level",
         "✓<br>project-level",
         "✓<br>project-level",
@@ -578,7 +578,7 @@
       ],
       [
         "Role rewards based on monthly XP",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -808,7 +808,7 @@
     "eyebrow": "FOR BRANDS & AGENCIES",
     "title": "Make your community your best source of answers",
     "subtitle": "Subo under your own name and avatar, billing your finance team can process, and research help whenever you want it.",
-    "note": "Built for community, Live Ops, and insights teams running branded Discord servers. Hobby and creator servers: stick with Free to VIP above.",
+    "note": "Built for community, Live Ops, and insights teams running branded Discord servers. Hobby and creator servers: stick with Free to Max above.",
     "includesLabel": "WHAT YOU GET",
     "plans": [
       {
@@ -823,7 +823,7 @@
           "Stripe invoice or PO, monthly or annual (not Discord in-app purchase)",
           "Eligible for supplier, security and vendor onboarding",
           "A named commercial contact at Subo",
-          "Everything VIP can do, on the communities covered by your agreement",
+          "Everything Max can do from January 1, 2027, on the communities covered by your agreement",
           "API and webhooks for your data stack and agents, MCP-friendly"
         ],
         "cta": "Book a call",
@@ -1528,7 +1528,7 @@
     },
     {
       "q": "Is a Discord form bot free?",
-      "a": "Subo has a free tier that covers 250 respondents per project and includes skip logic and the XP system. Paid tiers raise the respondent limit and add credits, more customization and new-response notifications."
+      "a": "Yes. Subo's Free plan includes skip logic, the XP system, role rewards and new-response notifications. Paid plans add more credits, more customization, and notifications to any role, with pings."
     },
     {
       "q": "Can members upload files or screenshots in a Discord form?",
@@ -1660,7 +1660,7 @@
       "sub": "Reward members with XP, roles, and achievements, based on how they answer, not just whether they finish.",
       "cards": [
         { "emoji": "⭐", "title": "XP rewards", "desc": "Every completed project earns XP points. Available on all plans, even free. Members see how and why every point changed with <a href=\"/blog/xp-history/\">XP History</a>." },
-        { "emoji": "🏆", "title": "Monthly leaderboard", "desc": "Premium+ servers get an automatic monthly XP leaderboard posted in Discord. Rank your most engaged members." },
+        { "emoji": "🏆", "title": "Monthly leaderboard", "desc": "Every server gets a monthly XP leaderboard that resets each month, in Discord with /leaderboard and on the web. Rank your most engaged members." },
         { "emoji": "🎭", "title": "Role rewards", "desc": "Automatically grant or remove Discord roles based on survey completion or XP thresholds." },
         { "emoji": "⚡", "title": "Action blocks", "desc": "Drop XP, role, or achievement rewards anywhere in the flow, fire mid-survey, conditionally on answers. Onboarding roles for new joiners, XP for quiz takers who got it right, beta access for the right candidates." },
         { "emoji": "🏷️", "title": "Custom XP name", "desc": "Rename XP to match your community's brand (\"Stars\", \"Coins\", \"Rep\") on Premium and above." },

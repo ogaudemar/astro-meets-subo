@@ -117,7 +117,7 @@ Subo **posts an invite message in a Discord channel** — it does not DM members
 Admins choose whether a survey runs natively in Discord or on the web, and whether it's open to anyone or restricted to community members. Members do not choose their mode.
 
 ### XP System
-Available on all plans. Custom XP name/value and per-survey role rewards require Premium+. Standard leaderboard (all-time XP) on all plans; monthly leaderboard on Premium+.
+Available on all plans, and so are per-survey role rewards, role rewards for monthly XP, and both leaderboards (all-time and monthly). Custom XP name/value require Premium+.
 
 ### Skip Logic
 Simple skip logic available on all plans. Advanced custom logic (write your own syntax) on VIP and Custom Bot only.

@@ -498,7 +498,7 @@
       [
         "700.000 Credits pro Monat, etwa 14.000 Antworten",
         "Mehr Anpassungsoptionen",
-        "Benachrichtigungen bei neuen Antworten",
+        "Benachrichtigungen bei neuen Antworten an jede Rolle, mit Ping",
         "Kein Tageslimit für Entwürfe, Audit & Zusammenfassungen"
       ],
       [
@@ -613,16 +613,16 @@
         "✓"
       ],
       [
-        "Benachrichtigungen bei neuen Antworten<br><small>Neue Antworten werden in einem privaten Kanal mit optionalem Ping gepostet</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "Benachrichtigungen bei neuen Antworten<br><small>Jede neue Antwort wird in einem Kanal oder Thread gepostet</small>",
+        "✓<br>Autor, Admins oder alle",
+        "✓<br>Jede Rolle, mit Ping",
+        "✓<br>Jede Rolle, mit Ping",
+        "✓<br>Jede Rolle, mit Ping",
+        "✓<br>Jede Rolle, mit Ping"
       ],
       [
         "Klonen<br><small>Umfragen und Convos duplizieren</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -630,7 +630,7 @@
       ],
       [
         "Einige Antworten löschen<br><small>Einige oder alle Antworten eines Projekts löschen</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -686,7 +686,7 @@
       ],
       [
         "Rollen-Belohnung",
-        "✗<br><small>1 Rolle serverweit für das Beantworten eines beliebigen Projekts</small>",
+        "✓<br>pro Projekt",
         "✓<br>pro Projekt",
         "✓<br>pro Projekt",
         "✓<br>pro Projekt",
@@ -694,7 +694,7 @@
       ],
       [
         "Rollen-Belohnungen basierend auf monatlichen XP",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -1957,7 +1957,7 @@
       },
       {
         "q": "Ist ein Discord-Formular-Bot kostenlos?",
-        "a": "Subo hat einen kostenlosen Plan, der 250 Befragte pro Projekt abdeckt, inklusive Skip-Logik und XP-System. Bezahlte Pläne heben das Limit an Befragten an und bringen KI-Credits, mehr Anpassung und Benachrichtigungen bei neuen Antworten."
+        "a": "Ja. Der kostenlose Plan von Subo umfasst Skip-Logik, das XP-System, Rollen-Belohnungen und Benachrichtigungen bei neuen Antworten. Bezahlte Pläne bringen mehr Credits, mehr Anpassung und Benachrichtigungen an jede Rolle, mit Ping."
       },
       {
         "q": "Kann ein Discord-Formular anonym sein?",
@@ -2183,7 +2183,7 @@
           {
             "emoji": "🏆",
             "title": "Monatliche Bestenliste",
-            "desc": "Server ab Premium erhalten automatisch eine monatliche XP-Bestenliste in Discord. Zeig, wer sich am meisten einbringt."
+            "desc": "Jeder Server bekommt eine monatliche XP-Bestenliste, die sich jeden Monat zurücksetzt, in Discord mit /leaderboard und im Web. Zeig, wer sich am meisten einbringt."
           },
           {
             "emoji": "🎭",

@@ -370,7 +370,7 @@
       [
         "700.000 créditos por mês, cerca de 14.000 respostas",
         "Mais personalização",
-        "Notificações de novas respostas",
+        "Notificações de novas respostas para qualquer cargo, com ping",
         "Sem limite diário de rascunhos, Audit & resumos"
       ],
       [
@@ -485,16 +485,16 @@
         "✓"
       ],
       [
-        "Notificações de novas respostas<br><small>Novas respostas publicadas em um canal privado com ping opcional</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "Notificações de novas respostas<br><small>Cada nova resposta é publicada em um canal ou tópico</small>",
+        "✓<br>Autor, administradores ou todos",
+        "✓<br>Qualquer cargo, com ping",
+        "✓<br>Qualquer cargo, com ping",
+        "✓<br>Qualquer cargo, com ping",
+        "✓<br>Qualquer cargo, com ping"
       ],
       [
         "Clonagem<br><small>Duplique suas enquetes e pesquisas</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -502,7 +502,7 @@
       ],
       [
         "Deletar algumas respostas<br><small>Delete algumas ou todas as respostas de uma pesquisa ou enquete</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -558,7 +558,7 @@
       ],
       [
         "Recompensa de cargo",
-        "✗<br><small>1 cargo por servidor para quem responder qualquer projeto</small>",
+        "✓<br>por projeto",
         "✓<br>por projeto",
         "✓<br>por projeto",
         "✓<br>por projeto",
@@ -566,7 +566,7 @@
       ],
       [
         "Recompensas de cargo por XP mensal",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",

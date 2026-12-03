@@ -70,7 +70,7 @@ Subo asks the questions in Discord. It posts an invite in a channel, and members
 
 That location gives you things a web form structurally cannot do, because they depend on knowing who someone is in your server:
 
-- **Roles and XP as the incentive.** You can award XP for completing a survey and grant a Discord role on completion, which gives you a reward that costs nothing and means something inside your community. This is where the gift-card problem goes away: you are paying in status, not money, and status is what people are in a community for. XP works on every plan; custom XP naming and per-survey role rewards are Premium features, as is the monthly leaderboard.
+- **Roles and XP as the incentive.** You can award XP for completing a survey and grant a Discord role on completion, which gives you a reward that costs nothing and means something inside your community. This is where the gift-card problem goes away: you are paying in status, not money, and status is what people are in a community for. XP, the monthly leaderboard and per-survey role rewards work on every plan; custom XP naming is a Premium feature.
 - **Role-based targeting.** Ask only the members who hold a specific role. A web form is open to whoever has the link.
 - **Three privacy modes, anonymous by default.** Transparent, Semi-Private, and Anonymous, set per project. New servers default to Anonymous, so honest answers are the starting point. The <a href="/blog/complete-guide-anonymous-surveys-discord/">anonymous surveys guide</a> covers when to use which.
 - **A role granted from the answer itself.** With <a href="/blog/action-blocks-release/">action blocks</a>, picking an option can assign a role, which turns a survey into onboarding, opt-in routing, or an application funnel.

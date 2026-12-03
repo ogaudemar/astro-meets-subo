@@ -382,7 +382,7 @@
       [
         "700 000 crédits par mois, environ 14 000 réponses",
         "Plus de personnalisation",
-        "Notifications de nouvelles réponses",
+        "Notifications de nouvelles réponses à n’importe quel rôle, avec ping",
         "Pas de limite quotidienne pour les brouillons, l’Audit et les résumés"
       ],
       [
@@ -497,16 +497,16 @@
         "✓"
       ],
       [
-        "Notifications de nouvelles réponses<br><small>Nouvelles réponses publiées dans un canal privé avec ping optionnel</small>",
-        "✗",
-        "✓",
-        "✓",
-        "✓",
-        "✓"
+        "Notifications de nouvelles réponses<br><small>Chaque nouvelle réponse est publiée dans un salon ou un fil</small>",
+        "✓<br>Auteur, admins ou tout le monde",
+        "✓<br>N’importe quel rôle, avec ping",
+        "✓<br>N’importe quel rôle, avec ping",
+        "✓<br>N’importe quel rôle, avec ping",
+        "✓<br>N’importe quel rôle, avec ping"
       ],
       [
         "Clonage<br><small>Duplique tes sondages et Convos</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -514,7 +514,7 @@
       ],
       [
         "Suppression de certaines réponses<br><small>Supprime tout ou partie des réponses d’un projet</small>",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -570,7 +570,7 @@
       ],
       [
         "Récompense de rôle",
-        "✗<br><small>1 rôle pour tout répondant à n'importe quel projet</small>",
+        "✓<br>par projet",
         "✓<br>par projet",
         "✓<br>par projet",
         "✓<br>par projet",
@@ -578,7 +578,7 @@
       ],
       [
         "Récompenses de rôle selon XP mensuel",
-        "✗",
+        "✓",
         "✓",
         "✓",
         "✓",
@@ -792,7 +792,7 @@
     "eyebrow": "POUR LES MARQUES ET LES AGENCES",
     "title": "Faites de votre communauté votre meilleure source de réponses",
     "subtitle": "Subo à votre nom et à votre image, une facturation que votre service financier peut traiter, et de l’aide sur vos études quand vous en avez besoin.",
-    "note": "Pensé pour les équipes communauté, Live Ops et insights qui animent un serveur Discord de marque. Serveurs perso et communautés de créateurs : restez sur les offres Gratuit à VIP ci-dessus.",
+    "note": "Pensé pour les équipes communauté, Live Ops et insights qui animent un serveur Discord de marque. Serveurs perso et communautés de créateurs : restez sur les offres Gratuit à Max ci-dessus.",
     "includesLabel": "CE QUE VOUS OBTENEZ",
     "plans": [
       {
@@ -807,7 +807,7 @@
           "Facture Stripe ou bon de commande, au mois ou à l’année (pas d’achat intégré Discord)",
           "Éligible aux processus de référencement fournisseur et de sécurité",
           "Un contact commercial dédié chez Subo",
-          "Tout ce que permet VIP, sur les communautés couvertes par votre contrat",
+          "Tout ce que permet Max à partir du 1er janvier 2027, sur les communautés couvertes par votre contrat",
           "API et webhooks pour votre stack data et vos agents, compatibles MCP"
         ],
         "cta": "Réservez un appel",
@@ -1357,7 +1357,7 @@
       "sub": "Récompense les membres avec de l'XP, des rôles et des succès selon leurs réponses, pas seulement selon s'ils finissent.",
       "cards": [
         { "emoji": "⭐", "title": "Récompenses XP", "desc": "Chaque projet complété rapporte des points XP. Disponible sur tous les plans, même gratuit. Tes membres voient comment et pourquoi chaque point a changé avec l'<a href=\"/blog/xp-history/\">Historique XP</a>." },
-        { "emoji": "🏆", "title": "Classement mensuel", "desc": "Les serveurs Premium+ reçoivent un classement XP mensuel automatique posté sur Discord. Classe tes membres les plus actifs." },
+        { "emoji": "🏆", "title": "Classement mensuel", "desc": "Chaque serveur a un classement XP mensuel, remis à zéro chaque mois, sur Discord avec /leaderboard et sur le web. Classe tes membres les plus actifs." },
         { "emoji": "🎭", "title": "Récompenses de rôles", "desc": "Attribue ou retire automatiquement des rôles Discord selon la complétion de sondage ou les seuils d'XP." },
         { "emoji": "⚡", "title": "Blocs d'action", "desc": "Dépose des récompenses XP, de rôle ou de succès n'importe où dans le flux, déclenchées en cours de sondage, conditionnellement selon les réponses. Rôles d'onboarding pour les nouveaux, XP pour les bons répondants au quiz, accès bêta pour les bons candidats." },
         { "emoji": "🏷️", "title": "Nom XP personnalisé", "desc": "Renomme l'XP pour correspondre à ta communauté (\"Étoiles\", \"Pièces\", \"Rep\") sur Premium et au-dessus." },
@@ -1481,7 +1481,7 @@
     { "q": "Comment m'assurer que seuls les membres de mon serveur remplissent un formulaire ?", "a": "Passe par la publication Discord. Les membres sont authentifiés par Discord quand ils appuient sur son bouton, donc chaque réponse vient de façon prouvée de quelqu'un de ton serveur, et chaque membre ne peut répondre qu'une fois. Tu peux aussi réserver le formulaire à un ou plusieurs rôles, pour qu'une candidature ou un formulaire staff ne s'ouvre qu'à ceux qui les ont. Le lien web peut plutôt être protégé par une vérification : appartenance au serveur Discord (rôles compris), suivi Twitch, abonnement YouTube ou jeu sur Steam, une seule suffit." },
     { "q": "Les répondants doivent-ils taper leur pseudo Discord ?", "a": "Non. Subo sait déjà qui répond, donc il n'y a aucun champ pseudo à oublier ou à mal orthographier. En modes transparent et semi-privé, chaque réponse arrive avec le pseudo du membre, ses rôles et la date à laquelle il a rejoint ton serveur, visibles dans le détail des réponses. En mode anonyme, ce lien est volontairement effacé." },
     { "q": "Des personnes sans compte Discord peuvent-elles remplir le formulaire ?", "a": "Oui, grâce à son lien web. La publication Discord et le lien web sont deux accès séparés, et un même projet peut avoir les deux : tes membres répondent depuis la publication dans ton serveur, et le lien touche tous les autres. Tu choisis qui le lien laisse entrer : toute personne ayant le lien, toute personne qui se connecte avec Discord, Twitch, Google ou Steam, ou seulement les personnes vérifiées comme membres de ton serveur Discord, followers Twitch, abonnés YouTube ou propriétaires de ton jeu." },
-    { "q": "Un bot de formulaire Discord, c'est gratuit ?", "a": "Subo a une offre gratuite qui couvre 250 répondants par projet, avec la logique de saut et le système d'XP. Les offres payantes relèvent la limite de répondants et ajoutent des crédits IA, plus de personnalisation et des notifications de nouvelles réponses." },
+    { "q": "Un bot de formulaire Discord, c'est gratuit ?", "a": "Oui. L'offre gratuite de Subo inclut la logique de saut, le système d'XP, les récompenses de rôle et les notifications de nouvelles réponses. Les offres payantes ajoutent plus de crédits, plus de personnalisation et les notifications à n'importe quel rôle, avec ping." },
     { "q": "Un formulaire Discord peut-il être anonyme ?", "a": "Oui. L'anonymat est l'un des trois modes de confidentialité, et dans ce mode personne, admins du serveur compris, ne peut relier une réponse à un membre. Les deux autres sont le mode transparent, où les réponses sont attribuées ouvertement, et le mode semi-privé, où les admins voient les réponses individuelles mais pas les autres membres." },
     { "q": "Comment récupérer les réponses ?", "a": "Les résultats sont dans l'admin web Subo, avec export CSV ou Google Sheets. Les réponses ouvertes peuvent être résumées par l'IA. Pour que les réponses arrivent automatiquement dans tes propres outils, il y a des webhooks et une API REST." }
   ],

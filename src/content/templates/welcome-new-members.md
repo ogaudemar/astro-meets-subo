@@ -36,7 +36,7 @@ steps:
     desc: "See what newcomers hope to get out of the server; Text Analysis summarizes the open answers."
 faq:
   - q: "Can everyone see the introductions?"
-    a: "By default no, only the mods. To post them publicly, turn on New Response Notifications (Premium) with your welcome channel as the Notification Channel: each completion posts the member's answers there. Then change the intro line to say so (for example \"Your answers will be posted in #welcome so everyone can say hi\"). Never post answers publicly without telling members first."
+    a: "By default no, only the mods. To post them publicly, turn on New Response Notifications with your welcome channel as the Notification Channel: each completion posts the member's answers there. Then change the intro line to say so (for example \"Your answers will be posted in #welcome so everyone can say hi\"). Never post answers publicly without telling members first."
   - q: "Can new members get a role or a badge?"
     a: "Yes, after cloning: create a \"Welcome aboard\" achievement in your community (it can link a Discord role, such as one that opens the rest of the server) and give it on completion. Achievements don't copy with a clone, so this is set up in your own community."
   - q: "Can it run automatically when someone joins?"
@@ -69,6 +69,6 @@ The first question is a choice rather than open text, so you can count why peopl
 
 ## Variants
 
-- **Public introductions:** post each member's answers in your welcome channel with New Response Notifications (Premium), and say so in the intro.
+- **Public introductions:** post each member's answers in your welcome channel with New Response Notifications, and say so in the intro.
 - **A role on completion:** create a "Welcome aboard" achievement linked to a role that opens the rest of the server, and give it at the end.
 - **Not a gaming server:** swap the game question for one about your topic (a book, a tool, a track) and keep the icebreaker line.
