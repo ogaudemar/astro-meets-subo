@@ -12,7 +12,7 @@
     "here as T1..T10 are defined there. Do not restate the reasoning in this file; it will drift."
   ],
   "version": 1,
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
 
   "framework": {
     "$about": [
@@ -435,5 +435,20 @@
       "reason": "DELIBERATE. This is the Convo launch announcement, the one page whose subject IS the product noun. T4 bans Convo from title/H1 because we will not rank for an invented category; naming it here is the point, not a ranking bet.",
       "clearedBy": "nothing — permanent exemption"
     }
+  },
+  "plans": {
+    "$about": [
+      "Plan names. Operator decision 2026-12-02: the Basic tier (API `basic`) is named Free in every",
+      "locale and stays Free even though credits can be bought on it, because 'free' is the search word.",
+      "Its label is the locale's own word for free, the SAME word the locale's plan sentences use",
+      "(`inSentence`), never 'standard', 'basic' or 'free as in freedom' (DE Standard, NL Vrij and",
+      "PT-BR Livre shipped once; fixed in batch cl-120226g). App key: tier_label_BasicTier.",
+      "Paid plan names are brand names and stay English in every locale."
+    ],
+    "free": {
+      "label": { "en": "Free", "fr": "Gratuit", "pt-BR": "Gratuito", "de": "Kostenlos", "es": "Gratuito", "it": "Gratuito", "nl": "Gratis", "pl": "Darmowy", "ru": "Бесплатный", "tr": "Ücretsiz" },
+      "inSentence": { "en": "the Free plan", "fr": "l'offre gratuite", "pt-BR": "o plano gratuito", "de": "das kostenlose Abo", "es": "el plan gratuito", "it": "il piano gratuito", "nl": "het gratis abonnement", "pl": "darmowy plan", "ru": "бесплатный тариф", "tr": "Ücretsiz plan" }
+    },
+    "paidKeptInEnglish": ["Premium", "VIP", "Max", "Custom Bot"]
   }
 }

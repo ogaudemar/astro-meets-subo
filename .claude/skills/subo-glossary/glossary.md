@@ -102,3 +102,16 @@ the admin's request (`/draft`, "Let Subo draft it" in the web app, API `generate
   "credits".
 - Other existing strings that still say AI ("AI Summary", "What gets sent to the AI?") are not
   decided yet: ask before changing them.
+
+## Plan names
+**Free**, **Premium**, **VIP**, **Max** and **Custom Bot**. Capitalized as names: "the Free plan",
+"upgrade to Premium".
+- **Free stays Free**, although a Free community can buy credits (operator, 2026-12-02): it costs
+  nothing to be on, and "free" is the word people search for. Do not rename it Starter, Basic or
+  Core in copy.
+- **Never write "Basic"** for it in copy: `basic` is only the internal tier and the public API
+  value (`tier: "basic"`), and stays so there.
+- **Translations:** Free takes the locale's own word for free, the same word its plan sentences
+  use (`plans.free` in `lexicon.json`: DE Kostenlos, ES/IT/PT-BR Gratuito, FR Gratuit, NL Gratis,
+  PL Darmowy, RU Бесплатный, TR Ücretsiz). The paid plan names are brand names and stay English.
+- Max (self-serve, 6,000,000 credits a month) is not the B2B Enterprise tier.
