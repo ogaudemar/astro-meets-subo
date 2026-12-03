@@ -519,7 +519,7 @@
         "name": "KOSTENLOS",
         "description": "Für kleinere Server",
         "price": "Kostenlos",
-        "image": "/images/subo-neon2-100.png"
+        "image": "/images/subo-free-100.png"
       },
       {
         "name": "PREMIUM",
@@ -544,7 +544,7 @@
         "inherits": "VIP",
         "description": "Alle VIP-Funktionen und die meisten Credits, für die aktivsten Communitys.",
         "price": "19,99 $/Monat<br>199,99 $/Jahr",
-        "image": "/images/subo-vip-100.png"
+        "image": "/images/subo-max-100.png"
       }
     ],
     "tableData": [

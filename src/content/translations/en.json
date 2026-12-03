@@ -403,7 +403,7 @@
         "name": "FREE",
         "description": "For smaller servers",
         "price": "Free",
-        "image": "/images/subo-neon2-100.png"
+        "image": "/images/subo-free-100.png"
       },
       {
         "name": "PREMIUM",
@@ -428,7 +428,7 @@
         "inherits": "VIP",
         "description": "Every VIP feature and the most credits, for the busiest communities.",
         "price": "$19.99/month<br>$199.99/year",
-        "image": "/images/subo-vip-100.png"
+        "image": "/images/subo-max-100.png"
       }
     ],
     "tableData": [
