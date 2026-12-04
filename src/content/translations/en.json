@@ -941,7 +941,7 @@
         "Nothing changes while your community has credits.",
         "If every credit is used, new members can't start a project until credits are added or renew. Anyone already answering finishes, and poll voters can still change their vote.",
         "No project is ever closed because of usage.",
-        "Whoever pays gets a warning at 75% and 90% of the month's credits, privately, never in a public channel."
+        "If your credits are on track to run out before they renew, whoever pays gets a warning, privately, never in a public channel."
       ]
     },
     "footnote": "Business, Agency and Enterprise plans are separate and don't change. <a href=\"#for-brands\">See Business plans</a>."

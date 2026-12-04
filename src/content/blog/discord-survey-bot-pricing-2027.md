@@ -1,6 +1,6 @@
 ---
-title: "New Pricing for 2027: No More Limits, More Credits, and a Max Plan"
-description: "From January 1, 2027, Subo has no limits on projects, respondents or answers. Answers use credits, every plan includes more of them, Premium and VIP keep their price, and Max is new for the busiest communities."
+title: "New Pricing for 2027: Simpler Limits, More Credits, and a Max Plan"
+description: "From January 1, 2027, Subo drops its limits on projects, respondents and answers per project. Answers use credits instead, every plan includes more of them, Premium and VIP keep their price, and Max is new for the busiest communities."
 pubDate: Dec 1 2026
 author: Subo Team
 tags:
@@ -20,7 +20,7 @@ faq:
 draft: true
 ---
 
-On January 1, 2027, Subo's pricing changes. The short version: there are no limits left to keep track of, the answers your members give use credits, and every plan includes more credits than before. Premium and VIP keep their price.
+On January 1, 2027, Subo's pricing changes. The short version: the limits on projects, open projects and respondents are gone, and one thing is left to keep track of: credits. The answers your members give use them, every plan includes more of them than before, and Premium and VIP keep their price.
 
 We're announcing it a month early so nobody finds out on the day. The new plans are already on the [pricing page](/pricing/) and in the dashboard.
 
@@ -39,7 +39,7 @@ Until January 1, every plan keeps the credits it has today.
 
 The old limits were hard to plan around. A survey could close in the middle of collecting because it hit 250 respondents, a busy month meant deleting old projects to make room, and none of it tracked what Subo actually does for you, which is run the answers your members give.
 
-So we dropped the limits and count the answers instead. Every answer uses 50 credits. A multi-select question counts once, changing a poll vote the same day doesn't count again, and test answers never count. Action blocks that fire, like a role given at the end of a survey, use 50 credits too. Content blocks are free, so there's no reason to cut an intro or an image to save credits.
+So we dropped the project limits and count the answers instead. Every answer uses 50 credits. A multi-select question counts once, changing a poll vote the same day doesn't count again, and test answers never count. Action blocks that fire, like a role given at the end of a survey, use 50 credits too. Content blocks are free, so there's no reason to cut an intro or an image to save credits.
 
 Usage is counted for the whole community, not per project. Splitting a 20-question survey into four short ones costs the same.
 
@@ -61,7 +61,7 @@ Monthly credits renew on your community's renewal day and don't roll over. Annua
 
 **Max** has every VIP feature and 6,000,000 credits a month. It's for communities that run surveys at scale every month, and you buy it in the Subo dashboard.
 
-**Free** now gets 100,000 credits every month instead of a one-off trial. Up to 500 answers a day come out of them, and each day includes 5 drafts, 10 audits and 1 project summary. Past those, earned or purchased credits pay, with no daily limit. New communities also get 50,000 credits when they install Subo.
+**Free** now gets 100,000 credits every month instead of a one-off trial. Free also has daily limits: up to 500 answers a day come out of the monthly credits, and each day includes 5 drafts, 10 audits and 1 project summary. Past those, earned or purchased credits pay, with no daily limit. New communities also get 50,000 credits when they install Subo.
 
 ---
 
@@ -86,7 +86,7 @@ Your community uses its monthly credits first, then earned credits (they expire 
 - **Credit packs**, one-off, in the Subo dashboard or the Discord store, at the same price: 1,100,000 credits for $4.99, 2,500,000 for $10.99, or 5,000,000 for $20.99.
 - **Usage-based billing**, for paid plans bought in the Subo dashboard. Answers keep coming and go on your next invoice at $5 per 1,000,000 credits (that's $0.25 per 1,000 answers), up to a spending cap you set. It's off until you turn it on.
 
-You'll see it coming. The dashboard shows how many credits your community has used this month and where it's heading, a banner appears from 75%, and whoever pays gets a private warning at 75% and 90%, in Discord or by email, never in a public channel.
+You'll see it coming. **Settings → Plan & Usage** shows every credit your community can spend in one bar, and when they should last until at your current pace. If they're on track to run out before your monthly credits renew, a banner appears in the dashboard and whoever pays gets a private warning, in Discord or by email, never in a public channel. While packs, earned credits or usage-based billing cover you, there are no warnings.
 
 If every credit is used anyway, nothing breaks for the people already answering. They finish, poll voters can still change their vote, and no project is closed. New members see that the project isn't taking new answers right now, until credits are added or renew. The message doesn't mention credits or plans.
 
