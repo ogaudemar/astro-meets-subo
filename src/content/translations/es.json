@@ -477,6 +477,7 @@
   ],
   "priceTable": {
     "comparisonTitle": "Comparar todas las funciones",
+    "answersNote": "<strong>¿Qué cuenta como una respuesta?</strong> Cada pregunta que responde un encuestado es una respuesta, y se suman las de todos los encuestados: 10 encuestados que participan en una votación suman 10 respuestas, igual que 1 encuestado que completa una Convo de 10 preguntas.",
     "categoryTitles": {
       "limits": "Créditos & límites",
       "builder": "Constructor de encuestas",

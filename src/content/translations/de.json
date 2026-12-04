@@ -478,6 +478,7 @@
   ],
   "priceTable": {
     "comparisonTitle": "Alle Funktionen vergleichen",
+    "answersNote": "<strong>Was zählt als Antwort?</strong> Jede Frage, die ein Befragter beantwortet, ist eine Antwort, und die Antworten aller Befragten werden zusammengezählt: 10 Befragte, die bei einer Umfrage abstimmen, ergeben 10 Antworten, genauso wie 1 Befragter, der eine Convo mit 10 Fragen abschließt.",
     "categoryTitles": {
       "limits": "Credits & Grenzen",
       "builder": "Fragebogen-Builder",

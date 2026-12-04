@@ -362,6 +362,7 @@
 
     "priceTable": {
     "comparisonTitle": "Compare all features",
+    "answersNote": "<strong>What counts as an answer?</strong> One respondent answering one question. Answers add up across all your respondents: 10 respondents voting in a poll make 10 answers, and so does 1 respondent completing a 10-question survey.",
     "categoryTitles": {
         "limits": "Credits & limits",
         "builder": "Survey builder",

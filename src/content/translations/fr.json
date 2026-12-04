@@ -362,6 +362,7 @@
 
   "priceTable": {
     "comparisonTitle": "Comparer toutes les fonctionnalités",
+    "answersNote": "<strong>Qu’est-ce qu’une réponse ?</strong> Chaque question à laquelle un répondant répond compte pour une réponse, et elles s’additionnent sur tous les répondants : 10 répondants qui votent à un sondage font 10 réponses, tout comme 1 répondant qui termine une Convo de 10 questions.",
     "categoryTitles": {
       "limits": "Crédits & limites",
       "builder": "Créateur de sondage",

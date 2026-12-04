@@ -350,6 +350,7 @@
 
     "priceTable": {
     "comparisonTitle": "Confronta tutte le funzionalità",
+    "answersNote": "<strong>Cosa conta come risposta?</strong> Ogni domanda a cui risponde un rispondente è una risposta, e si sommano quelle di tutti i rispondenti: 10 rispondenti che votano in un poll fanno 10 risposte, così come 1 rispondente che completa una Convo da 10 domande.",
     "categoryTitles": {
         "limits": "Crediti & limiti",
         "builder": "Generatore di sondaggi",

@@ -350,6 +350,7 @@
 
     "priceTable": {
     "comparisonTitle": "Comparar todos os recursos",
+    "answersNote": "<strong>O que conta como uma resposta?</strong> Cada pergunta que um respondente responde é uma resposta, e elas se somam entre todos os respondentes: 10 respondentes que votam em uma enquete somam 10 respostas, assim como 1 respondente que completa uma Convo de 10 perguntas.",
     "categoryTitles": {
         "limits": "Créditos & limites",
         "builder": "Criador de pesquisa",
