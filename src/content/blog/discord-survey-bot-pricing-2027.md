@@ -20,9 +20,9 @@ faq:
 draft: true
 ---
 
-On January 1, 2027, Subo's pricing changes. The short version: the limits on projects, open projects and respondents are gone, and one thing is left to keep track of: credits. The answers your members give use them, every plan includes more of them than before, and Premium and VIP keep their price.
+On January 1, 2027, we're making a few changes to the Subo pricing structure. The short version: fewer limits, more features in the Free tier, and usage measured in credits. 
 
-We're announcing it a month early so nobody finds out on the day. The new plans are already on the [pricing page](/pricing/) and in the dashboard.
+We're announcing the new model a month early so nobody finds out on the day. The new plans are already on the [pricing page](/pricing/) and in the dashboard.
 
 ---
 
